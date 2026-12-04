@@ -101,10 +101,10 @@
         </li>
         <li>
           <a href="#tools">
-            <span class="dir-icons" aria-hidden="true"><img src="icons/download-center.png" width="28" height="28" alt=""><img src="icons/qnap-homebridge-manager.png" width="28" height="28" alt=""><img src="icons/pigeon-post.png" width="28" height="28" alt=""></span>
+            <span class="dir-icons" aria-hidden="true"><img src="icons/download-center.png" width="28" height="28" alt=""><img src="icons/qnap-homebridge-manager.png" width="28" height="28" alt=""><img src="icons/icloud-vault.svg" width="28" height="28" alt=""><img src="icons/pigeon-post.png" width="28" height="28" alt=""></span>
             <span class="dir-label">NAS &amp; Chrome</span>
-            <span class="dir-line">A download manager and a Homebridge manager for QNAP NAS, and a Gmail notifier for Chrome.</span>
-            <span class="dir-meta">3 tools · free, open source</span>
+            <span class="dir-line">Download and Homebridge managers for QNAP NAS, an iCloud photo backup for your own NAS, and a Gmail notifier for Chrome.</span>
+            <span class="dir-meta">4 tools · free, open source</span>
           </a>
         </li>
       </ul>
@@ -356,6 +356,14 @@
                 <rect class="shape" x="258" y="100" width="12" height="20" rx="2"/>
                 <path class="detail" d="M262 104V114M266 104V114"/>
               </a>
+              <a class="dev c-vault" href="#icloud-vault" data-project="icloud-vault" data-room="living"
+                 aria-label="Vault for iCloud: phone on the coffee table in the living room, browsing the family’s photos kept on the NAS"
+                 data-where="Phone on the coffee table in the living room, browsing the family’s photos kept on the NAS">
+                <rect class="hit" x="88" y="356" width="36" height="46"/>
+                <g class="fx"><g class="photo" transform="rotate(-10 90 326.5)"><rect x="82" y="320" width="16" height="13" rx="1.5"/><path d="M84.5 330.5L88 326L90.5 328.5L92.5 326.5L95.5 330.5"/></g><g class="photo"><rect x="98" y="313" width="16" height="13" rx="1.5"/><path d="M100.5 323.5L104 319L106.5 321.5L108.5 319.5L111.5 323.5"/></g><g class="photo" transform="rotate(10 122 326.5)"><rect x="114" y="320" width="16" height="13" rx="1.5"/><path d="M116.5 330.5L120 326L122.5 328.5L124.5 326.5L127.5 330.5"/></g></g>
+                <rect class="shape" x="99" y="366" width="14" height="26" rx="3"/>
+                <path class="detail" d="M104.5 370H107.5M102.5 386L105 382L107.5 384.5L109.5 383L111 386"/>
+              </a>
               <a class="dev c-pigeon" href="#pigeon-post" data-project="pigeon-post" data-room="study"
                  aria-label="Pigeon Post for Gmail: Chrome on the laptop in the study"
                  data-where="Chrome on the laptop in the study">
@@ -489,7 +497,7 @@
 
     <section class="group" id="tools" aria-labelledby="tools-title">
       <h2 id="tools-title">Tools for QNAP NAS and Chrome</h2>
-      <p class="group-note">A download manager and a Homebridge manager that run on a QNAP NAS itself, and a Gmail notifier for Chrome. All three are free and open source.</p>
+      <p class="group-note">A download manager and a Homebridge manager that run on a QNAP NAS itself, a backup that keeps your family’s iCloud photos on your own NAS or server, and a Gmail notifier for Chrome. All four are free and open source.</p>
       <ul class="projects">
         <li class="project c-dc" id="download-center">
           <img src="icons/download-center.png" width="56" height="56" alt="">
@@ -522,6 +530,23 @@
               <a href="https://developers.homebridge.io/qnap-homebridge-manager/">Product page</a>
               <a class="quiet" href="https://github.com/homebridge/qnap-homebridge-manager">Source code</a>
               <a class="quiet" href="https://blog.ctsite.cc/2026/12/qnap-homebridge-manager.html" hreflang="zh-Hant">Article (Chinese)</a>
+            </p>
+          </div>
+        </li>
+        <li class="project c-vault" id="icloud-vault">
+          <img src="icons/icloud-vault.svg" width="56" height="56" alt="">
+          <div>
+            <h3>Vault for iCloud</h3>
+            <p class="desc">Back up the iCloud Photos and iCloud Drive files of your family’s Apple IDs to your own NAS or server, and browse them in a private web album on a computer or a phone. Photos deleted in iCloud stay in the vault, so you can free up iCloud storage without losing them. One Docker service, with an app for QNAP NAS that installs and manages it.</p>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>Docker (amd64, arm64); QNAP QTS 5 (x86_64)</dd></div>
+              <div><dt>Interface</dt><dd>English, Traditional Chinese</dd></div>
+              <div><dt>Price</dt><dd>Free, open source (MIT or Apache-2.0)</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://github.com/ctsite/icloud-vault/blob/main/docs/installation.md">Get started</a>
+              <a class="quiet" href="https://github.com/ctsite/icloud-vault-qnap">QNAP app</a>
+              <a class="quiet" href="https://github.com/ctsite/icloud-vault">Source code</a>
             </p>
           </div>
         </li>
