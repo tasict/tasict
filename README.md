@@ -14,8 +14,17 @@ Apps for Mac, Windows, Linux, iPhone and Apple Watch, and free, open-source Home
 | [homebridge-panasonic-smart-app](https://github.com/tasict/homebridge-panasonic-smart-app) | Appliances from Panasonic Smart App (Taiwan) in Apple Home |
 | [homebridge-mqttthing-ex](https://github.com/tasict/homebridge-mqttthing-ex) | MQTT topics as HomeKit accessories; the maintained successor to homebridge-mqttthing |
 | [DownloadCenter](https://github.com/tasict/DownloadCenter) | Download manager for QNAP NAS |
-| [qnap-homebridge-manager](https://github.com/homebridge/qnap-homebridge-manager) | Several Homebridges on one QNAP NAS, each in its own Docker container with its own address on your network |
 | [pigeon-post-for-gmail](https://github.com/tasict/pigeon-post-for-gmail) | Gmail unread counts and notifications in Chrome |
+
+## In organizations
+
+These projects live in GitHub organizations, so they don't show in this account's repository list.
+
+| Repository | What it does |
+| --- | --- |
+| [ctsite/icloud-vault](https://github.com/ctsite/icloud-vault) | Vault for iCloud: backs up iCloud Photos and iCloud Drive from several Apple IDs to your own storage, and serves them as a private web album; open source |
+| [ctsite/icloud-vault-qnap](https://github.com/ctsite/icloud-vault-qnap) | The QNAP app that installs and manages Vault for iCloud on QTS through Container Station |
+| [homebridge/qnap-homebridge-manager](https://github.com/homebridge/qnap-homebridge-manager) | Several Homebridges on one QNAP NAS, each in its own Docker container with its own address on your network |
 
 ## This repository
 
