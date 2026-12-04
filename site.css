@@ -28,6 +28,7 @@
   --roborock: #e5413a;
   --mqtt: #660066;
   --dc: #5a3fd4;
+  --hbm: #17a2a0;
   --pigeon: #d2382c;
   --turnout: #1f5fbf;
   --peaberry: #9a5800;
@@ -53,6 +54,7 @@
     --roborock: #ff6a5f;
     --mqtt: #d98ad9;
     --dc: #b2a0ff;
+    --hbm: #4cc9c6;
     --pigeon: #ff7a6e;
     --turnout: #6fa3f2;
     --peaberry: #ffb224;
@@ -67,6 +69,7 @@
 .c-roborock { --c: var(--roborock); }
 .c-mqtt { --c: var(--mqtt); }
 .c-dc { --c: var(--dc); }
+.c-hbm { --c: var(--hbm); }
 .c-pigeon { --c: var(--pigeon); }
 .c-turnout { --c: var(--turnout); }
 .c-peaberry { --c: var(--peaberry); }
@@ -455,6 +458,8 @@ h1 {
 .plan .dev .fx .led { fill: var(--c); stroke: none; }
 .plan .dev .fx .badge { fill: var(--c); stroke: var(--floor); stroke-width: 1.5; }
 .plan .dev .fx .ring { stroke-width: 1.2; opacity: 0; }
+.plan .dev .fx .house { stroke-width: 1.2; stroke-linejoin: round; }
+.plan .dev .fx .window { fill: var(--c); stroke: none; }
 .plan .dev .fx :is(.glow, .drum, .badge, .ring) { transform-box: fill-box; transform-origin: center; }
 
 .plan .dev.is-lit .shape { fill: var(--c); }
@@ -479,6 +484,7 @@ h1 {
   .plan .devices > .dev:nth-child(5) { animation-delay: 0.73s; }
   .plan .devices > .dev:nth-child(6) { animation-delay: 0.85s; }
   .plan .devices > .dev:nth-child(7) { animation-delay: 0.97s; }
+  .plan .devices > .dev:nth-child(8) { animation-delay: 1.09s; }
   .plan .devices > .dev .shape { animation: power-on-fill 0.9s ease-out backwards; animation-delay: inherit; }
 }
 
@@ -493,7 +499,8 @@ h1 {
 }
 
 /* A lit device, or one a filter picked, is running: air blows, the vacuum's route moves,
-   the drum turns, the NAS lights blink, a mail notification arrives, the light pulses */
+   the drum turns, the NAS lights blink, the Homebridges' windows light up one by one,
+   a mail notification arrives, the light pulses */
 @media (prefers-reduced-motion: no-preference) {
   .plan .dev:is(.is-lit, .is-match) .air path { animation: blow 2.4s ease-out infinite backwards; }
   .plan .dev:is(.is-lit, .is-match) .air path:nth-child(2) { animation-delay: 0.4s; }
@@ -506,6 +513,10 @@ h1 {
   .plan .dev:is(.is-lit, .is-match) .badge { animation: pop 0.45s cubic-bezier(0.3, 1.6, 0.5, 1) backwards; }
   .plan .dev:is(.is-lit, .is-match) .ring { animation: ring 1.8s ease-out 0.3s infinite; }
   .plan .dev:is(.is-lit, .is-match) .glow { animation: glow 2.2s ease-in-out infinite; }
+  .plan .dev:is(.is-lit, .is-match) .window { animation: lights-on 0.3s ease-out backwards; }
+  .plan .dev:is(.is-lit, .is-match) .window:nth-child(1) { animation-delay: 0.15s; }
+  .plan .dev:is(.is-lit, .is-match) .window:nth-child(2) { animation-delay: 0.45s; }
+  .plan .dev:is(.is-lit, .is-match) .window:nth-child(3) { animation-delay: 0.75s; }
 }
 
 .plan .air-down { --dy: 6px; }
@@ -521,6 +532,7 @@ h1 {
 @keyframes tumble { to { transform: rotate(1turn); } }
 @keyframes blink { 50% { opacity: 0.15; } }
 @keyframes pop { from { transform: scale(0); } }
+@keyframes lights-on { from { opacity: 0; } }
 
 @keyframes ring {
   from { opacity: 0.9; transform: scale(1); }

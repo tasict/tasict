@@ -101,10 +101,10 @@
         </li>
         <li>
           <a href="#tools">
-            <span class="dir-icons" aria-hidden="true"><img src="icons/download-center.png" width="28" height="28" alt=""><img src="icons/pigeon-post.png" width="28" height="28" alt=""></span>
+            <span class="dir-icons" aria-hidden="true"><img src="icons/download-center.png" width="28" height="28" alt=""><img src="icons/qnap-homebridge-manager.png" width="28" height="28" alt=""><img src="icons/pigeon-post.png" width="28" height="28" alt=""></span>
             <span class="dir-label">NAS &amp; Chrome</span>
-            <span class="dir-line">A download manager for QNAP NAS and a Gmail notifier for Chrome.</span>
-            <span class="dir-meta">2 tools · free, open source</span>
+            <span class="dir-line">A download manager and a Homebridge manager for QNAP NAS, and a Gmail notifier for Chrome.</span>
+            <span class="dir-meta">3 tools · free, open source</span>
           </a>
         </li>
       </ul>
@@ -221,7 +221,7 @@
 
     <section class="group smart-home" aria-labelledby="smart-home">
       <h2 id="smart-home">Homebridge plugins for Apple Home</h2>
-      <p class="group-note">Bring Daikin, Hitachi and Panasonic appliances, Roborock robot vacuums and MQTT devices into the Home app, with Siri, scenes and automations. Each plugin runs on Homebridge, which you can host on a Raspberry Pi, a NAS or any always-on computer at home. All five are free and open source.</p>
+      <p class="group-note">Bring Daikin, Hitachi and Panasonic appliances, Roborock robot vacuums and MQTT devices into the Home app, with Siri, scenes and automations. Each plugin runs on Homebridge, which you can host on a Raspberry Pi, a NAS or any always-on computer at home. All five are free and open source. On a QNAP NAS, <a href="#qnap-homebridge-manager">QNAP Homebridge Manager</a> runs several Homebridges side by side.</p>
 
       <div class="plan-wrap">
         <figure class="plan-fig">
@@ -347,6 +347,14 @@
                 <rect class="shape" x="372" y="30" width="34" height="30" rx="3"/>
                 <path class="detail" d="M381 37V53M389 37V53M397 37V53"/>
                 <g class="fx"><circle class="led" cx="381" cy="56.5" r="1.6"/><circle class="led" cx="389" cy="56.5" r="1.6"/><circle class="led" cx="397" cy="56.5" r="1.6"/></g>
+              </a>
+              <a class="dev c-hbm" href="#qnap-homebridge-manager" data-project="qnap-homebridge-manager" data-room="study"
+                 aria-label="QNAP Homebridge Manager: NAS on the bookshelf in the study, running several Homebridges"
+                 data-where="NAS on the bookshelf in the study, running several Homebridges">
+                <rect class="hit" x="252" y="90" width="26" height="40"/>
+                <g class="fx"><path class="house" d="M275 149H324M279 146V138H290V146ZM277.5 138L284.5 132.5L291.5 138M294 146V138H305V146ZM292.5 138L299.5 132.5L306.5 138M309 146V138H320V146ZM307.5 138L314.5 132.5L321.5 138"/><g><rect class="window" x="282.5" y="140" width="4" height="3.5" rx="0.5"/><rect class="window" x="297.5" y="140" width="4" height="3.5" rx="0.5"/><rect class="window" x="312.5" y="140" width="4" height="3.5" rx="0.5"/></g></g>
+                <rect class="shape" x="258" y="100" width="12" height="20" rx="2"/>
+                <path class="detail" d="M262 104V114M266 104V114"/>
               </a>
               <a class="dev c-pigeon" href="#pigeon-post" data-project="pigeon-post" data-room="study"
                  aria-label="Pigeon Post for Gmail: Chrome on the laptop in the study"
@@ -481,7 +489,7 @@
 
     <section class="group" id="tools" aria-labelledby="tools-title">
       <h2 id="tools-title">Tools for QNAP NAS and Chrome</h2>
-      <p class="group-note">A download manager that runs on the NAS itself, and a Gmail notifier for Chrome. Both are free and open source.</p>
+      <p class="group-note">A download manager and a Homebridge manager that run on a QNAP NAS itself, and a Gmail notifier for Chrome. All three are free and open source.</p>
       <ul class="projects">
         <li class="project c-dc" id="download-center">
           <img src="icons/download-center.png" width="56" height="56" alt="">
@@ -497,6 +505,22 @@
               <a href="https://tasict.github.io/DownloadCenter/">Product page</a>
               <a class="quiet" href="https://github.com/tasict/DownloadCenter">Source code</a>
               <a class="quiet" href="https://blog.ctsite.cc/2026/10/download-center.html" hreflang="zh-Hant">Article (Chinese)</a>
+            </p>
+          </div>
+        </li>
+        <li class="project c-hbm" id="qnap-homebridge-manager">
+          <img src="icons/qnap-homebridge-manager.png" width="56" height="56" alt="">
+          <div>
+            <h3>QNAP Homebridge Manager</h3>
+            <p class="desc">Run several Homebridges on one QNAP NAS, each in its own Docker container with its own address on your home network, and look after all of them from one page on the QTS desktop. An upgrade switches back if the new version does not stay up, and Homebridge containers you already run can be taken over without pairing the Home app again.</p>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>QNAP QTS 5 (x86_64), Container Station</dd></div>
+              <div><dt>Interface</dt><dd>Traditional Chinese, Japanese</dd></div>
+              <div><dt>Price</dt><dd>Free, open source (GPL-3.0)</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://developers.homebridge.io/qnap-homebridge-manager/">Product page</a>
+              <a class="quiet" href="https://github.com/homebridge/qnap-homebridge-manager">Source code</a>
             </p>
           </div>
         </li>

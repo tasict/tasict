@@ -53,6 +53,7 @@
 
   <h2>The Homebridge plugins and tools</h2>
   <p>Most of the products solve the same problem: a device you already own works with its maker’s app but not with Apple Home. The plugins run on <a href="https://homebridge.io/">Homebridge</a>, an open-source server you host on a Raspberry Pi, a NAS or any always-on computer at home. Homebridge presents each device to the Home app, so it can be controlled from the Home app and with Siri, and take part in scenes and automations alongside your other accessories.</p>
+  <p>QNAP Homebridge Manager is for the Homebridge side of the same setup. It runs several Homebridges on one QNAP NAS, each in its own Docker container with its own address on the home network, and looks after all of them from one page on the QTS desktop. Homebridge containers that already run on the NAS can be taken over without pairing the Home app again.</p>
   <p>The two tools outside Apple Home follow the same idea of working with what is already there. Download Center runs on the QNAP NAS itself, so downloads carry on with your computer switched off. Pigeon Post for Gmail uses the Gmail accounts already signed in to Chrome, with no extra sign-in, no OAuth and no server.</p>
 
   <h2>How the plugins are built</h2>
@@ -63,7 +64,7 @@
     <li><strong>Reviewed by Homebridge.</strong> Daikin Local Platform, Jci Hitachi Platform and Panasonic Smart App are reviewed by the Homebridge team and listed as verified plugins.</li>
     <li><strong>Existing setups keep working.</strong> MQTT Thing EX is a maintained TypeScript successor to homebridge-mqttthing and reads an existing configuration unchanged.</li>
   </ul>
-  <p>The Homebridge plugins, Download Center, Pigeon Post for Gmail and InputWeave are released under open-source licenses (MIT, Apache-2.0 or GPL-3.0, listed with each one on the <a href="/#products">home page</a>), and their full source code is on GitHub. The other apps come with their own terms, on each app’s site.</p>
+  <p>The Homebridge plugins, QNAP Homebridge Manager, Download Center, Pigeon Post for Gmail and InputWeave are released under open-source licenses (MIT, Apache-2.0 or GPL-3.0, listed with each one on the <a href="/#products">home page</a>), and their full source code is on GitHub. The other apps come with their own terms, on each app’s site.</p>
 
   <h2>Articles about each product</h2>
   <p>The <a href="https://blog.ctsite.cc/">ctsite.cc blog</a> has a longer article for each product, written in Traditional Chinese: the problem it solves, how it connects to the device, what it can do in the Home app, how to set it up and what to know before you start. The blog also carries development notes on work in progress.</p>
@@ -91,7 +92,7 @@
   <p>InputWeave, the Homebridge plugins and the tools are free. The home page of this site and the blog show Google AdSense ads, which the <a href="privacy.html">privacy policy</a> describes. If one of the free products is useful to you, you can also support its development <a href="https://tasict.bobaboba.me">with a bubble tea</a> (paid by card, no PayPal account needed) or through <a href="https://paypal.me/tasict">PayPal</a>.</p>
 
   <h2>Trademarks</h2>
-  <p>Apple Home, HomeKit, Mac, macOS, iPhone, Apple Watch, Apple Health and App Store are trademarks of Apple Inc. WireGuard is a registered trademark of Jason A. Donenfeld. Windows is a trademark of Microsoft Corporation, and Linux is the registered trademark of Linus Torvalds. Ubuntu, Debian, Daikin, Hitachi, Panasonic, Roborock, QNAP, Chrome and Gmail are trademarks of their respective owners, and Matter is a trademark of the Connectivity Standards Alliance. The products on this site are independent projects, not affiliated with or endorsed by any of these companies.</p>
+  <p>Apple Home, HomeKit, Mac, macOS, iPhone, Apple Watch, Apple Health and App Store are trademarks of Apple Inc. WireGuard is a registered trademark of Jason A. Donenfeld. Windows is a trademark of Microsoft Corporation, and Linux is the registered trademark of Linus Torvalds. Ubuntu, Debian, Daikin, Hitachi, Panasonic, Roborock, QNAP, Docker, Chrome and Gmail are trademarks of their respective owners, and Matter is a trademark of the Connectivity Standards Alliance. The products on this site are independent projects, not affiliated with or endorsed by any of these companies.</p>
 </main>
 
 <footer class="foot">

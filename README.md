@@ -14,6 +14,7 @@ Apps for Mac, Windows, Linux, iPhone and Apple Watch, and free, open-source Home
 | [homebridge-panasonic-smart-app](https://github.com/tasict/homebridge-panasonic-smart-app) | Appliances from Panasonic Smart App (Taiwan) in Apple Home |
 | [homebridge-mqttthing-ex](https://github.com/tasict/homebridge-mqttthing-ex) | MQTT topics as HomeKit accessories; the maintained successor to homebridge-mqttthing |
 | [DownloadCenter](https://github.com/tasict/DownloadCenter) | Download manager for QNAP NAS |
+| [qnap-homebridge-manager](https://github.com/homebridge/qnap-homebridge-manager) | Several Homebridges on one QNAP NAS, each in its own Docker container with its own address on your network |
 | [pigeon-post-for-gmail](https://github.com/tasict/pigeon-post-for-gmail) | Gmail unread counts and notifications in Chrome |
 
 ## This repository
