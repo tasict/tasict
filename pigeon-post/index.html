@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Pigeon Post for Gmail: unread counts for every account in Chrome</title>
+<meta name="description" content="Pigeon Post for Gmail is a Chrome extension that shows unread counts and desktop notifications for every Gmail account signed in to Chrome — no extra sign-in, no OAuth, no server.">
+<link rel="canonical" href="https://www.ctsite.cc/pigeon-post/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ctsite.cc">
+<meta property="og:url" content="https://www.ctsite.cc/pigeon-post/">
+<meta property="og:title" content="Pigeon Post for Gmail: unread counts for every account in Chrome">
+<meta property="og:description" content="Pigeon Post for Gmail is a Chrome extension that shows unread counts and desktop notifications for every Gmail account signed in to Chrome — no extra sign-in, no OAuth, no server.">
+<meta property="og:image" content="https://www.ctsite.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF0EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869768897978172"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="/">ctsite.cc</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/#products">Products</a>
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="/about.html">About</a>
+  </nav>
+</header>
+
+<main class="doc" id="main">
+  <h1>Pigeon Post for Gmail: unread counts for every account in Chrome</h1>
+  <p class="lede">Pigeon Post for Gmail is a Chrome extension that keeps track of unread mail for every Gmail account signed in to Chrome. It shows the counts on the toolbar icon and raises desktop notifications for new mail, per account and per label. It uses the sign-ins Chrome already has: there is no extra sign-in, no OAuth flow and no server of the developer's in between. It is free and open source under GPL-3.0, and not affiliated with Google.</p>
+
+  <h2>Per label, per account</h2>
+  <p>Gmail users rarely care about one undifferentiated unread number. In Pigeon Post you decide, for the inbox, starred mail and each label, whether it counts toward the toolbar number, notifies, or is ignored — so the icon can show, say, inbox plus starred while a noisy label stays silent, and only the inbox raises notifications. When several messages arrive at once they can arrive as one combined notification or one each, and you can mark a message read straight from the notification, mark a whole account's unread mail read from the list, or click a message to open it in the right Gmail account, reusing a Gmail tab that is already open.</p>
+  <p>Each account signed in to Chrome gets its own section in the pop-up list, which can be collapsed separately, and its own name, colour and sound, so you can tell at a glance — or by ear — which mailbox a notification belongs to. There are twelve sounds, all synthesised in the browser with Web Audio; one of them is a pigeon's coo. The toolbar badge can show the total across accounts or each account separately, space permitting. Settings sync through Chrome, following you to other computers signed in to the same Chrome account, and they are recorded by email address rather than sign-in order, so a different order on another machine does not apply the wrong settings to a mailbox.</p>
+
+  <h2>Privacy, stated plainly</h2>
+  <p>Pigeon Post talks only to Google. Reading unread mail and marking it read go to <code>mail.google.com</code>; the only other connection is to Google's image servers, and only if you choose to use your Google account picture as a mailbox icon. There is no developer server, no analytics, no advertising and no tracking, and no remote code is loaded. The sender, subject and summary of unread messages are held only in memory and cleared when Chrome closes; it reads summaries of unread mail, never full message bodies, and besides marking read at your request it never sends, deletes or modifies any mail. Removing the extension deletes everything it stored on the computer. The whole extension is plain HTML and JavaScript for Manifest V3, with no build step and no dependencies, and the source is on GitHub for anyone to check.</p>
+
+  <h2>Requirements and honest limits</h2>
+  <p>Pigeon Post needs Chrome 120 or later, and a Gmail account signed in to Chrome; installing it from the Chrome Web Store and pinning it to the toolbar takes about a minute, and the interface is available in eight languages. Two limits come from Gmail itself and are worth knowing. Gmail does not push events to extensions, so Pigeon Post checks on a timer — every 30 seconds to 15 minutes, one minute by default; shorter intervals mean faster notifications. And marking read uses the same internal interface as the Gmail web page itself, identified by the <code>GMAIL_AT</code> cookie. That interface is undocumented and can break when Gmail changes; if the token expires, the extension retries through a background Gmail tab, and if Google asks for re-verification the account is flagged in the list with a button to the verification page. Marking all as read handles the newest 20 unread messages in an inbox at a time.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>Does it need my Gmail password or OAuth access?</strong></p>
+  <p>Neither. It works with the Gmail accounts already signed in to Chrome, which is the whole design: nothing new to sign in to, and no third-party access to grant or revoke.</p>
+  <p><strong>Can it read my emails?</strong></p>
+  <p>It reads the sender, subject and summary of unread messages to show counts and notifications, holds them only in memory, and never opens full message bodies. It cannot send or delete mail.</p>
+  <p><strong>Why did a notification arrive late?</strong></p>
+  <p>Because checking is timed, not pushed. Set the interval shorter in Settings — down to 30 seconds — if you want notifications sooner, at the cost of checking more often.</p>
+
+  <h2>Where to get it</h2>
+  <ul>
+    <li>Add to Chrome: <a href="https://chromewebstore.google.com/detail/pigeon-post-for-gmail/adflaplgialinhjpiiggopbhebjjiddd">Pigeon Post for Gmail, on the Chrome Web Store</a></li>
+    <li>Source code: <a href="https://github.com/tasict/pigeon-post-for-gmail">github.com/tasict/pigeon-post-for-gmail</a></li>
+    <li>Longer article (Traditional Chinese): <a href="https://blog.ctsite.cc/2026/10/pigeon-post-gmail.html">Pigeon Post for Gmail, on the ctsite.cc blog</a></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>© 2026 tasict. Each product’s license or terms are on its own page.</p>
+  <p class="foot-links">
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="https://github.com/tasict">GitHub</a>
+    <a href="https://tasict.bobaboba.me">Support development</a>
+    <a href="/privacy.html">Privacy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

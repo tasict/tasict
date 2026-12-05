@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Download Center: a download manager that runs on your QNAP NAS</title>
+<meta name="description" content="Download Center is a free, open-source download manager that runs on your QNAP NAS: HTTP, FTP, SFTP and BitTorrent downloads in one queue, with notifications and chat commands.">
+<link rel="canonical" href="https://www.ctsite.cc/download-center/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ctsite.cc">
+<meta property="og:url" content="https://www.ctsite.cc/download-center/">
+<meta property="og:title" content="Download Center: a download manager that runs on your QNAP NAS">
+<meta property="og:description" content="Download Center is a free, open-source download manager that runs on your QNAP NAS: HTTP, FTP, SFTP and BitTorrent downloads in one queue, with notifications and chat commands.">
+<meta property="og:image" content="https://www.ctsite.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF0EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869768897978172"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="/">ctsite.cc</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/#products">Products</a>
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="/about.html">About</a>
+  </nav>
+</header>
+
+<main class="doc" id="main">
+  <h1>Download Center: a download manager that runs on your QNAP NAS</h1>
+  <p class="lede">Download Center is a download manager for QNAP NAS, and an independent alternative to QNAP's Download Station. It runs entirely on the NAS itself, so downloads carry on with your computer switched off, and HTTP, FTP, SFTP and BitTorrent downloads share one queue you can follow from a desktop browser or a phone. It is free and open source under the MIT licence, and not affiliated with QNAP.</p>
+
+  <h2>One queue, however a download arrives</h2>
+  <p>Downloads can be added from the web interface, by chat commands, or from other programs through a REST API — and whichever way they arrive, they end up in the same list on the NAS. URLs are handled by libcurl and BitTorrent by libtorrent 2.0, with a daemon written in Go in the middle. It recognises more kinds of link than Download Station 5.10.4 does — HTTP and HTTPS including HTTP/2, FTP, SFTP, SCP, torrent files and magnet links; the older app lacks HTTP/2, SFTP and SCP. URLs and torrents can each have their own simultaneous-download and speed limits, a weekly schedule of full-speed, limited and paused periods, and rules for how long to seed, by ratio or by time. HTTP, FTP and SFTP downloads resume from where they stopped after a pause, a dropped connection or a NAS restart, and URLs and torrents can go through an HTTP or SOCKS5 proxy, per task or per site. Finished files can be moved automatically into a folder you choose.</p>
+  <p>There is no registration and no cloud. You sign in with your NAS account and QTS handles the sign-in, two-step verification included. Administrators see all downloads; everyone else sees only their own, with files kept in their own home folder. The interface is served by QTS's web server, works as a window on the QTS desktop or directly at <code>https://&lt;your NAS&gt;/DownloadCenter/</code> on a phone, comes in light and dark themes and 13 languages. Small things are included: you can look inside an archive before extracting it, public Google Drive links download without an account, and Qget, Qfile and the browser extensions keep working after Download Station is removed or disabled.</p>
+
+  <h2>It tells you, and you can answer</h2>
+  <p>When a download finishes, fails, or the disk is running low, Download Center sends a message: to Telegram, LINE, Discord or Slack, to your phone through ntfy, Gotify or Bark, to the QTS notification centre, or as an HMAC-signed webhook to your own service. On Telegram — and on LINE, when the NAS is reachable from outside over HTTPS — you can reply with commands such as <code>/list</code>, <code>/add</code>, <code>/pause</code>, <code>/resume</code> and <code>/speed</code> to run the queue from the chat. Each chat account is first linked to a NAS account with a one-time pairing code, and can never do more than that account is allowed to do. For your own scripts there is a REST API with personal access tokens, an event stream, chat commands over HTTP and signed webhooks.</p>
+
+  <h2>Installing, and moving from Download Station</h2>
+  <p>Download Center supports QTS on Intel, AMD and ARM processors and is published as a <code>.qpkg</code> on GitHub, installed manually through App Center — pick the file for your processor (x86_64, arm_64, or the ARMv7 packages). The package has no QNAP digital signature, so App Center will warn you; you can allow it for this install, or allow unsigned apps in App Center's settings. If you are moving over, the settings screen can import Download Station's settings, unfinished downloads, history and site accounts; the import only reads, can be run again, and does not change Download Station's own files.</p>
+  <p>One thing to use it within: Download Center only downloads the URLs, torrent files and magnet links you give it. It does not provide, search for or recommend any content — download only what you have the right to. And with BitTorrent, downloading also shares the pieces you already have with other people, who can see your IP address.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>Does it replace Download Station?</strong></p>
+  <p>It is an alternative that runs alongside it. QNAP's own apps (Qget, Qfile, browser extensions) can connect to Download Center after Download Station is removed or disabled, and your Download Station data can be imported, so moving over does not mean starting again.</p>
+  <p><strong>Does the NAS need to be reachable from the internet?</strong></p>
+  <p>No. The web interface works on your home network, and Telegram notifications and commands work with the NAS not exposed at all. Only LINE commands need the NAS reachable over HTTPS.</p>
+  <p><strong>Which QNAP models does it run on?</strong></p>
+  <p>Any QTS NAS with an Intel, AMD or ARM processor, installed as a <code>.qpkg</code> for that processor. The processor model is shown in QTS under Control Panel › System Status.</p>
+
+  <h2>Where to get it</h2>
+  <ul>
+    <li>Product page: <a href="https://tasict.github.io/DownloadCenter/">tasict.github.io/DownloadCenter</a></li>
+    <li>Source code and installer downloads: <a href="https://github.com/tasict/DownloadCenter">github.com/tasict/DownloadCenter</a></li>
+    <li>Longer article (Traditional Chinese): <a href="https://blog.ctsite.cc/2026/10/download-center.html">Download Center, on the ctsite.cc blog</a></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>© 2026 tasict. Each product’s license or terms are on its own page.</p>
+  <p class="foot-links">
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="https://github.com/tasict">GitHub</a>
+    <a href="https://tasict.bobaboba.me">Support development</a>
+    <a href="/privacy.html">Privacy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

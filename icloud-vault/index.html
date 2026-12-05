@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Vault for iCloud: your iCloud photos and files, on your own storage</title>
+<meta name="description" content="Vault for iCloud (icloud-vault) is a self-hosted Docker service that backs up iCloud Photos and iCloud Drive from several Apple IDs to your own storage, with a private web album. Early v0.1.x software.">
+<link rel="canonical" href="https://www.ctsite.cc/icloud-vault/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ctsite.cc">
+<meta property="og:url" content="https://www.ctsite.cc/icloud-vault/">
+<meta property="og:title" content="Vault for iCloud: your iCloud photos and files, on your own storage">
+<meta property="og:description" content="Vault for iCloud (icloud-vault) is a self-hosted Docker service that backs up iCloud Photos and iCloud Drive from several Apple IDs to your own storage, with a private web album. Early v0.1.x software.">
+<meta property="og:image" content="https://www.ctsite.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF0EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869768897978172"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="/">ctsite.cc</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/#products">Products</a>
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="/about.html">About</a>
+  </nav>
+</header>
+
+<main class="doc" id="main">
+  <h1>Vault for iCloud: your iCloud photos and files, on your own storage</h1>
+  <p class="lede">Vault for iCloud (<code>icloud-vault</code>) is a self-hosted service that backs up the photo libraries and iCloud Drive files of several Apple IDs to storage you own — a NAS, a disk or a server — and lets the household browse them in a private web album. It is a single Docker container, with an app for QNAP NAS that installs and manages it. <strong>It is early software, currently at v0.1.x</strong>, and it is not affiliated with Apple.</p>
+
+  <h2>A vault, not a mirror</h2>
+  <p>Most backup tools mirror: delete a photo in iCloud and the copy goes too. That is the opposite of what you want when the point is to free up iCloud space. Vault for iCloud keeps what iCloud deletes, in its albums, timeline and search, exactly as it was — so you can clear space in iCloud without losing anything. A "free up iCloud storage" flow helps you do that deliberately: pick photos by age and type, see what will happen, and only downloaded, checksum-verified photos can be chosen. They go to Recently Deleted in iCloud and stay in the vault. If you would rather deletions were followed, mirror mode is there per account.</p>
+
+  <h2>How it works</h2>
+  <p>Each person links their own Apple ID on the website, signing in to Apple and typing the code from their iPhone, iPad or Mac. The service then downloads everything — every version of every photo — and afterwards only what is new, on a schedule, once a day by default. Every download is checked against iCloud's checksums. The files land in ordinary folders on your disk, laid out by date, so they are yours whatever happens to this program. Alongside the files it keeps what iCloud knows about each photo: albums, favourites, titles, captions, keywords, edits and locations, in a searchable catalog. Places get their names — country, region, city or district, in English and Traditional Chinese — worked out on your own machine; locations are not sent anywhere. The people you named in Photos come along too, so search finds their photos by name. iCloud Drive can be backed up per account as well, folder by folder, with the previous version of a changed file kept for 30 days, to browse, preview and download on the website.</p>
+  <p>The web album is the other half. Each user sees only the iCloud accounts they own or were given access to; one super administrator sees everything. Sign-in is by password plus an authenticator app, or a passkey. Notifications go out through the website, ntfy, email, Telegram, Discord or a webhook when an account needs signing in again or a sync has something to report. The service is written in Rust, the website in React, and the image runs on amd64 and arm64. It is free and open source, under the MIT or Apache-2.0 licence, at your option.</p>
+
+  <h2>Before you start</h2>
+  <p>The limits are worth stating plainly, because they come from how iCloud works. Apple offers no public API for iCloud Photos, so, like other tools of its kind, this service uses the same web services as icloud.com, which Apple can change without notice. Accounts with Advanced Data Protection cannot be read through iCloud on the web and are not supported, and "Access iCloud Data on the Web" must be on. An Apple ID needs a trusted device for its verification codes; accounts that get codes only by text message, or sign in with a security key, cannot be linked yet. And you need storage for the whole library, plus some for thumbnails and previews. The service only reads from iCloud; the one exception is the free-up-storage flow, which you start yourself, for your own account, after confirming three times.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>Is this a backup or a sync?</strong></p>
+  <p>A backup with a web album on top. By default deletions in iCloud are not followed, which is what makes it safe to free up iCloud space. Mirror mode, which does follow deletions, is available per account.</p>
+  <p><strong>What happens to my files if the project disappears?</strong></p>
+  <p>Nothing. Photos and files are stored as plain files in folders by date on your own disk. The catalog adds search and albums, but the files themselves do not depend on the program.</p>
+  <p><strong>How finished is it?</strong></p>
+  <p>It is at v0.1.x: working, in daily use by its author, and changing. Expect rough edges, and read the installation and troubleshooting guides in the repository before trusting it with the only copy of anything — which, like any backup, it should never be.</p>
+
+  <h2>Where to get it</h2>
+  <ul>
+    <li>Source code, installation guide and releases: <a href="https://github.com/ctsite/icloud-vault">github.com/ctsite/icloud-vault</a></li>
+    <li>QNAP NAS app: <a href="https://github.com/ctsite/icloud-vault-qnap">github.com/ctsite/icloud-vault-qnap</a></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>© 2026 tasict. Each product’s license or terms are on its own page.</p>
+  <p class="foot-links">
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="https://github.com/tasict">GitHub</a>
+    <a href="https://tasict.bobaboba.me">Support development</a>
+    <a href="/privacy.html">Privacy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Homebridge plugins for Apple Home</title>
+<meta name="description" content="Five free, open-source Homebridge plugins that bring Roborock vacuums, Daikin, Hitachi and Panasonic appliances and MQTT devices into Apple Home, with local control where the device allows it.">
+<link rel="canonical" href="https://www.ctsite.cc/homebridge-plugins/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ctsite.cc">
+<meta property="og:url" content="https://www.ctsite.cc/homebridge-plugins/">
+<meta property="og:title" content="Homebridge plugins for Apple Home">
+<meta property="og:description" content="Five free, open-source Homebridge plugins that bring Roborock vacuums, Daikin, Hitachi and Panasonic appliances and MQTT devices into Apple Home, with local control where the device allows it.">
+<meta property="og:image" content="https://www.ctsite.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF0EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869768897978172"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="/">ctsite.cc</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/#products">Products</a>
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="/about.html">About</a>
+  </nav>
+</header>
+
+<main class="doc" id="main">
+  <h1>Homebridge plugins for Apple Home</h1>
+  <p class="lede">These five plugins bring appliances you already own into Apple Home. Each runs on <a href="https://homebridge.io/">Homebridge</a> — an open-source server you host yourself on a Raspberry Pi, a NAS or any always-on computer at home — and presents the device to the Home app, where it works with Siri, scenes and automations alongside your other accessories. All five are free and open source, written and maintained by one developer.</p>
+
+  <h2>A shared approach</h2>
+  <p>The plugins follow the same rules. Local control where the device allows it, so things keep working when a maker's cloud does not. Existing setups keep working: settings and configurations from earlier tools are read unchanged where a plugin succeeds one. And the appliances are the ones actually sold where the readers are — two of the plugins exist specifically for the Taiwan versions of their makers' apps, which the global integrations do not cover. Three of the five — Daikin, Hitachi and Panasonic — have been reviewed by the Homebridge team and are listed as Homebridge Verified plugins. The Roborock and MQTT Thing EX plugins have verification applications under review.</p>
+
+  <h2>The five plugins</h2>
+  <p><strong>Roborock Vacuum</strong> (MIT) controls Roborock robot vacuums from the Home app, over HomeKit or Matter. Starting a clean, stopping and sending the vacuum back to its dock work over your local network; the Roborock cloud is needed to sign in and fetch the device list, after which the plugin can start in a local-only mode when the cloud is unreachable, with cloud-only features returning on their own when it recovers. Per vacuum you choose HomeKit — a fan-style tile, with filter and brush life shown — or Matter (Beta), a native robot vacuum with room selection. Confirmed models run from the S4 through the S8 series, Q series and Saros 10; vacuums that only exist in the Xiaomi Home app are not visible to it.</p>
+  <p><strong>Daikin Local Platform</strong> (Apache-2.0, Homebridge Verified) controls Daikin air conditioners entirely on your home network: the plugin talks to each unit's Wi-Fi adapter directly, with no cloud in between. The Home app shows the modes the unit actually supports, fan speeds from auto and quiet through five levels, swing controls and, where the adapter reports them, humidity and outdoor temperature sensors. Since version 2.0 each unit can instead use Matter, which is how power-measuring adapters show electricity use in the Home app's Energy view. It supports the local-control adapters in current use — newer modules, the BRP069 generation, AirBase and the encrypted BRP072C — but not Daikin's newest cloud-only generation, which no local plugin can control.</p>
+  <p><strong>Jci Hitachi Platform</strong> (Apache-2.0, Homebridge Verified) brings Hitachi air conditioners registered in the AirCloud Home app (Hitachi Taiwan) into Apple Home, through Hitachi's cloud. State changes made with the remote or the AirCloud app are pushed to Homebridge within seconds, with a 60-second poll as backup. Beyond power, mode, temperature and a seven-step fan, each unit carries humidity and air-quality sensors fed by the machine's own PM2.5 readings, and a frost-wash reminder. With the owner's account signed in, there are also switches for quick mode, frost wash and automatic frost wash, which starts a wash five minutes after the unit is switched off, if it is still off and a wash is due.</p>
+  <p><strong>Panasonic Smart App</strong> (Apache-2.0, Homebridge Verified) covers the appliances in Panasonic Smart App (Taiwan): air conditioners, dehumidifiers, air purifiers, heat-pump heat exchangers and smart switches each appear as the right kind of accessory with the controls they actually have. Washers and dryers are never operated remotely — for safety they must be started on the machine — but each gets "finished" and "running" sensors, so the Home app can tell you the laundry is done. Since version 2.0 the plugin prefers your local network, talking to the appliance's Wi-Fi module directly, and falls back to Panasonic's cloud when the module cannot be reached.</p>
+  <p><strong>MQTT Thing EX</strong> (Apache-2.0) turns MQTT topics into HomeKit accessories — 37 accessory types in all, from lights and sensors to locks and thermostats, plus a custom type that combines several services into one accessory. It is a maintained TypeScript rewrite of homebridge-mqttthing and reads an existing configuration unchanged — same <code>mqttthing</code> accessory name, topics and codec files — so rooms, scenes and automations survive the move with no re-pairing. A platform mode lets devices sharing a broker share one connection, and gives each device a fixed identity so renaming is just a label change.</p>
+
+  <h2>Running several Homebridges on a QNAP NAS</h2>
+  <p>Also in the family: QNAP Homebridge Manager, a QPKG app that runs several Homebridge instances on one QNAP NAS, each in its own Docker container with its own address on your home network, managed from one page on the QTS desktop. An upgrade that does not stay up switches back on its own, and Homebridge containers already running on the NAS can be taken over without pairing the Home app again. The project now lives in the Homebridge organisation on GitHub, where it sits alongside the official Synology package.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>What do I need to run these?</strong></p>
+  <p>A computer that stays on at home — a Raspberry Pi, a NAS or similar — running Homebridge, and the appliance itself already set up in its maker's app. Each plugin's own page lists its Homebridge and Node.js versions.</p>
+  <p><strong>Do the plugins phone home or need an account with the developer?</strong></p>
+  <p>No. They talk to your devices, your MQTT broker, or the appliance maker's cloud account that you sign in with. There is no developer account, no analytics and no advertising.</p>
+  <p><strong>Which should I install for a Taiwan appliance?</strong></p>
+  <p>For Hitachi, the Jci Hitachi Platform with the AirCloud Home app; for Panasonic, the Panasonic Smart App plugin with the Taiwan Smart App service. Both exist because the Taiwan services differ from the global ones.</p>
+
+  <h2>Where to get it</h2>
+  <ul>
+    <li>Roborock Vacuum: <a href="https://github.com/tasict/homebridge-roborock-vacuum">github.com/tasict/homebridge-roborock-vacuum</a></li>
+    <li>Daikin Local Platform: <a href="https://github.com/tasict/homebridge-daikin-local-platform">github.com/tasict/homebridge-daikin-local-platform</a></li>
+    <li>Jci Hitachi Platform: <a href="https://github.com/tasict/homebridge-jci-hitachi-platform">github.com/tasict/homebridge-jci-hitachi-platform</a></li>
+    <li>Panasonic Smart App: <a href="https://github.com/tasict/homebridge-panasonic-smart-app">github.com/tasict/homebridge-panasonic-smart-app</a></li>
+    <li>MQTT Thing EX: <a href="https://github.com/tasict/homebridge-mqttthing-ex">github.com/tasict/homebridge-mqttthing-ex</a></li>
+    <li>QNAP Homebridge Manager: <a href="https://github.com/homebridge/qnap-homebridge-manager">github.com/homebridge/qnap-homebridge-manager</a></li>
+    <li>Longer articles (Traditional Chinese): <a href="https://blog.ctsite.cc/">the ctsite.cc blog</a></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>© 2026 tasict. Each product’s license or terms are on its own page.</p>
+  <p class="foot-links">
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="https://github.com/tasict">GitHub</a>
+    <a href="https://tasict.bobaboba.me">Support development</a>
+    <a href="/privacy.html">Privacy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

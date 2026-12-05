@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Peaberry: keep your Mac awake while AI agents work</title>
+<meta name="description" content="Peaberry is a Mac menu bar app, coming soon, that keeps your Mac awake while AI agents work and hands sleep back to your settings when the last one finishes.">
+<link rel="canonical" href="https://www.ctsite.cc/peaberry/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ctsite.cc">
+<meta property="og:url" content="https://www.ctsite.cc/peaberry/">
+<meta property="og:title" content="Peaberry: keep your Mac awake while AI agents work">
+<meta property="og:description" content="Peaberry is a Mac menu bar app, coming soon, that keeps your Mac awake while AI agents work and hands sleep back to your settings when the last one finishes.">
+<meta property="og:image" content="https://www.ctsite.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF0EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869768897978172"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="/">ctsite.cc</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/#products">Products</a>
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="/about.html">About</a>
+  </nav>
+</header>
+
+<main class="doc" id="main">
+  <h1>Peaberry: keep your Mac awake while AI agents work</h1>
+  <p class="lede"><strong>Peaberry is coming soon and is not available yet.</strong> It is a menu bar app for macOS that lets AI agents keep the Mac awake while they work. When the last one is done, sleep goes back to your macOS settings. This page describes what it will do; the product site is where the release will be announced.</p>
+
+  <h2>The problem</h2>
+  <p>macOS sleeps when nobody touches the keyboard. An AI agent working through a long task does not touch it either, so the Mac reaches its idle timer and sleeps in the middle of the job, and the session goes with it. The usual fixes are both bad: turning sleep off entirely and forgetting about it, or sitting nearby to nudge the mouse. Peaberry takes the third option — the agent itself asks for exactly the time its work needs.</p>
+
+  <h2>How agents ask</h2>
+  <p>An agent holds the Mac awake by opening a URL that ties the hold to its own process:</p>
+  <pre><code>open "peaberry://hold?pid=$$&amp;id=agent&amp;reason=build" &amp;&amp; ./build.sh</code></pre>
+  <p>When the shell exits, the hold ends; there is nothing to release. A hold can also be for a number of minutes, 24 hours at most. If an agent crashes or forgets to clean up, its hold still ends within seconds of the process exiting. Several agents can hold at once, each under its own name, up to 16 at a time; the Mac stays awake while any of them is running, and goes back to your sleep settings the moment the last one ends.</p>
+  <p>Agents can only ask. Whether they may is a switch in Settings that no command can turn on. Before you decide, the first request is let through for up to 15 minutes so the work is not lost, with Stop and Always allow in the panel; every hold has its own Stop button. Setting an agent up takes one copied prompt: paste it into the agent's chat, and it reads the skill file that ships inside Peaberry and installs it its own way. Any agent that can read a file and run a shell command can use it. Checking in is cheap, too: a one-line <code>--brief</code> answer, and a <code>--wait</code> that blocks until something actually happens while using almost no CPU.</p>
+  <p>Peaberry also watches the battery. On battery at 20%, or with 20 minutes left, an agent that checks in is told to bring its work to a stopping point and say how far it got. At a floor you set (10% by default), Peaberry lets go of every hold so the Mac can sleep before it runs out; the holds take effect again once you plug in.</p>
+
+  <h2>Without agents: scenes</h2>
+  <p>One of four scenes runs at a time. Smart control, the default, changes nothing about sleep except for agents' requests. Working keeps the Mac awake while processes you name are running, or while the CPU is busy, and waits two minutes after the work stops so the gap between jobs does not count. Presenting keeps the display on for two hours with the desktop hidden. Leaving it running allows eight hours for downloads, exports and backups, with the display allowed to sleep. A Diagnostics tab answers the two questions people actually ask — why is my Mac still awake, and why did it fall asleep — one line per answer.</p>
+  <p>Peaberry has no network access at all; the macOS sandbox would block it if it tried. It collects no data, has no analytics, no account and no tracking, and there is no subscription, in-app purchase or advertising. It will run on macOS 15 or later, on Apple silicon and Intel, and is planned for the Mac App Store. One limit no app can remove: a MacBook with its lid closed and no external display will still sleep.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>Is Peaberry available now?</strong></p>
+  <p>No. It is coming soon and has not been released. This page and the product site describe the finished design; watch the product site for the Mac App Store release.</p>
+  <p><strong>Which agents does it work with?</strong></p>
+  <p>Any agent that can read a file and run shell commands. Setup is a prompt you paste into the agent's chat; the agent reads the skill file inside Peaberry and installs it in its own way.</p>
+  <p><strong>Can an agent keep my Mac awake without my permission?</strong></p>
+  <p>No. Letting programs ask over <code>peaberry://</code> is a switch in Settings that only you can turn on, the first request is capped at 15 minutes until you allow more, and every hold can be stopped from the panel.</p>
+
+  <h2>Where to get it</h2>
+  <ul>
+    <li>Product site (release news will appear there): <a href="https://peaberry.ctsite.cc/">peaberry.ctsite.cc</a></li>
+    <li>Longer article (Traditional Chinese): <a href="https://blog.ctsite.cc/2026/10/peaberry.html">Peaberry, on the ctsite.cc blog</a></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>© 2026 tasict. Each product’s license or terms are on its own page.</p>
+  <p class="foot-links">
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="https://github.com/tasict">GitHub</a>
+    <a href="https://tasict.bobaboba.me">Support development</a>
+    <a href="/privacy.html">Privacy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
