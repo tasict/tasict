@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Turnout: a WireGuard client for Mac and Windows</title>
+<meta name="description" content="Turnout is a native WireGuard client for Mac and Windows that runs your wg-quick configs as written, with your hooks and routes intact, and lets each tunnel leave through the network interface you choose.">
+<link rel="canonical" href="https://www.ctsite.cc/turnout/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ctsite.cc">
+<meta property="og:url" content="https://www.ctsite.cc/turnout/">
+<meta property="og:title" content="Turnout: a WireGuard client for Mac and Windows">
+<meta property="og:description" content="Turnout is a native WireGuard client for Mac and Windows that runs your wg-quick configs as written, with your hooks and routes intact, and lets each tunnel leave through the network interface you choose.">
+<meta property="og:image" content="https://www.ctsite.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDF0EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869768897978172"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="top">
+  <a class="mark" href="/">ctsite.cc</a>
+  <nav class="nav" aria-label="Site">
+    <a href="/#products">Products</a>
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="/about.html">About</a>
+  </nav>
+</header>
+
+<main class="doc" id="main">
+  <h1>Turnout: a WireGuard client for Mac and Windows</h1>
+  <p class="lede">Turnout connects a Mac or a Windows PC to WireGuard servers the way wg-quick does, in a native app. Your existing <code>.conf</code> files work as they are: hooks run, routes stay yours, and for each tunnel you can choose which network interface its encrypted traffic leaves through.</p>
+
+  <h2>Why it exists</h2>
+  <p>The command-line wg-quick is dependable, but it is a script, not an app. It does not show you what a tunnel is doing, it does not reconnect by itself when the network changes, and it gives you no say over which interface a tunnel uses when your machine has more than one way out — a dock's Ethernet cable next to Wi-Fi, for example. Turnout keeps wg-quick's behaviour as the reference and puts it in a Mac and Windows app that shows each tunnel's live path: the tunnel, the interface it leaves through, and the server, with the line going solid once the server answers.</p>
+
+  <h2>Your configs, applied the way wg-quick applies them</h2>
+  <p>Turnout reads the <code>.conf</code> files you already use and applies them step for step: on a Mac with the same system tools wg-quick uses, on Windows with Windows' own network functions. <code>PreUp</code>, <code>PostUp</code>, <code>PreDown</code> and <code>PostDown</code> hooks run with <code>%i</code> and <code>%I</code> substituted as usual, and an administrator approves a file's hooks before they can run. AllowedIPs are routed into the tunnel most specific first; a full tunnel uses the <code>0.0.0.0/1</code> and <code>128.0.0.0/1</code> halves instead of replacing your default route, and the server's own address stays on your physical gateway so it never routes into its own tunnel. DNS servers and search domains apply while the tunnel is up and are put back when it goes down. You can edit a tunnel as a form or as text and switch between the two; changes rewrite only the lines they touch, so your comments and ordering stay where you put them.</p>
+  <p>Two extra lines, written as <code>#@</code> comments that wg-quick ignores, cover what the standard format cannot express. <code>#@ BindInterface</code> pins a tunnel's encrypted traffic to one interface, such as <code>en0</code> or a Windows adapter like <code>Ethernet 2</code>, even when another interface holds the default route. <code>#@ Route … dev</code> sends chosen networks out through an interface instead of into the tunnel.</p>
+
+  <h2>It follows the network, and connects by itself</h2>
+  <p>When gateways, interfaces or links change, or the computer wakes from sleep, Turnout puts the tunnel's routes back on the current gateways, works out the automatic MTU again and re-applies DNS. A tunnel can also carry a schedule, a list of Wi-Fi networks, or both: turned on, it stays connected only while its rules allow, pauses outside them, and resumes by itself when they allow it again. Turned off, it stays off whatever the rules say.</p>
+  <p>On the Mac, a peer can be switched to Phantun when a network blocks or slows UDP — some hotel and guest Wi-Fi, some carriers. Turnout then sends WireGuard's packets inside a TCP connection to a Phantun server in front of your WireGuard server, and handles the TCP side itself; nothing else runs on your Mac. Phantun is Mac-only: on Windows a config that uses it is shown but not connected, because Windows lets an app send self-made TCP segments only through a kernel driver.</p>
+
+  <h2>Requirements and price</h2>
+  <p>Turnout runs on macOS 15 or later (Apple silicon and Intel) and Windows 11 on x64. It works with your own WireGuard servers and wg-quick configs; it is a client, not a VPN service, and there is no account and no Turnout server in between. It costs US$19 once, covers three computers, Mac or Windows, and comes with a 7-day trial and a 14-day refund.</p>
+
+  <h2>FAQ</h2>
+  <p><strong>Can I keep using my existing wg-quick files?</strong></p>
+  <p>Yes. Import <code>.conf</code> files or a <code>.zip</code> of them, including the official WireGuard app's exports. The <code>#@</code> lines Turnout adds are comments to wg-quick, so the same file still works with <code>wg-quick up</code> anywhere else.</p>
+  <p><strong>Does Turnout replace my WireGuard server?</strong></p>
+  <p>No. You still run a WireGuard server (or use one you already have access to). Turnout is the client on your Mac or PC, and it applies your configuration the way wg-quick would.</p>
+  <p><strong>What happens when the interface a tunnel is bound to disappears?</strong></p>
+  <p>If it comes back, the tunnel binds to it again and handshakes again. If it is gone for good, the route to the server becomes a blackhole so handshakes cannot slip into the tunnel itself, and routes that skip the tunnel wait until the interface returns.</p>
+
+  <h2>Where to get it</h2>
+  <ul>
+    <li>Product site and download: <a href="https://turnout.ctsite.cc/">turnout.ctsite.cc</a></li>
+    <li>Longer article (Traditional Chinese): <a href="https://blog.ctsite.cc/2026/10/turnout.html">Turnout, on the ctsite.cc blog</a></li>
+  </ul>
+</main>
+
+<footer class="foot">
+  <p>© 2026 tasict. Each product’s license or terms are on its own page.</p>
+  <p class="foot-links">
+    <a href="https://blog.ctsite.cc/">Blog</a>
+    <a href="https://github.com/tasict">GitHub</a>
+    <a href="https://tasict.bobaboba.me">Support development</a>
+    <a href="/privacy.html">Privacy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
