@@ -874,6 +874,9 @@ img.icon-square { border-radius: 22.5%; box-shadow: 0 0 0 1px var(--rule); }
 .doc li { margin: 4px 0; }
 .doc a { text-underline-offset: 3px; text-decoration-color: var(--line); text-decoration-thickness: 1.5px; }
 .doc a:hover { text-decoration-color: var(--ink); }
+.doc .film { margin: 24px 0 8px; }
+.doc .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); border-radius: 12px; background: var(--floor); }
+.doc .film figcaption { margin-top: 8px; font-size: 0.9375rem; color: var(--muted); }
 
 /* Footer */
 
