@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.ctsite.cc/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.ctsite.cc/privacy.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.ctsite.cc/about.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.ctsite.cc/turnout/</loc>
@@ -35,14 +35,6 @@
   <url>
     <loc>https://www.ctsite.cc/icloud-vault/</loc>
     <lastmod>2026-12-13</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://www.ctsite.cc/icloud-vault/vault-for-icloud-promo.jpg</video:thumbnail_loc>
-      <video:title>Vault for iCloud in 30 seconds</video:title>
-      <video:description>Your family's iCloud photos, backed up at home: Vault for iCloud keeps the photos, iCloud Drive files and shared albums of every family member on your own storage, and a photo deleted in iCloud stays safe in your vault. Free, open source and self-hosted, with Docker or on a QNAP NAS.</video:description>
-      <video:content_loc>https://www.ctsite.cc/icloud-vault/vault-for-icloud-promo.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-13</video:publication_date>
-    </video:video>
   </url>
   <url>
     <loc>https://www.ctsite.cc/download-center/</loc>
