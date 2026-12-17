@@ -30,6 +30,7 @@
   --dc: #5a3fd4;
   --hbm: #17a2a0;
   --vault: #1d6b65;
+  --kaze: #0b7f93;
   --pigeon: #d2382c;
   --turnout: #1f5fbf;
   --peaberry: #9a5800;
@@ -57,6 +58,7 @@
     --dc: #b2a0ff;
     --hbm: #4cc9c6;
     --vault: #5bbdb2;
+    --kaze: #3cc2d6;
     --pigeon: #ff7a6e;
     --turnout: #6fa3f2;
     --peaberry: #ffb224;
@@ -73,6 +75,7 @@
 .c-dc { --c: var(--dc); }
 .c-hbm { --c: var(--hbm); }
 .c-vault { --c: var(--vault); }
+.c-kaze { --c: var(--kaze); }
 .c-pigeon { --c: var(--pigeon); }
 .c-turnout { --c: var(--turnout); }
 .c-peaberry { --c: var(--peaberry); }
@@ -201,7 +204,7 @@ a:focus-visible {
   .rooms > #tools { margin-top: 52px; }
   .rooms > .smart-home > .plan-wrap {
     grid-column: 2;
-    grid-row: 1 / span 4;
+    grid-row: 1 / span 5;
     align-self: stretch;
     margin: 0;
   }
@@ -373,7 +376,7 @@ h1 {
   .directory ul { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 28px; }
   .directory a {
     display: grid;
-    grid-template-columns: 76px minmax(0, 1fr);
+    grid-template-columns: 90px minmax(0, 1fr);
     grid-template-areas: "icons label" "icons meta";
     align-items: center;
     column-gap: 12px;
@@ -385,6 +388,162 @@ h1 {
   .dir-label { grid-area: label; font-size: 1.0625rem; }
   .dir-line { display: none; }
   .dir-meta { grid-area: meta; padding: 0; color: var(--muted); font-weight: 500; }
+}
+
+/* Spotlight: one product set apart between the directory and the lists, tinted with that product's color the way a lit room is.
+   Its drawing uses the plan's shapes: the home app, the board and the appliance, joined by the two links the board keeps up. */
+
+.spotlight {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+  margin-top: 56px;
+  padding: clamp(20px, 3.4vw, 40px);
+  border: 1.5px solid var(--rule);
+  border-color: color-mix(in srgb, var(--c) 34%, var(--rule));
+  border-radius: 14px;
+  background: var(--floor);
+  background: color-mix(in srgb, var(--c) 7%, var(--floor));
+}
+
+.spot-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.spot-kicker img { display: block; width: 28px; height: 28px; }
+.spot-name { font-weight: 800; font-stretch: 112%; letter-spacing: -0.01em; }
+.spot-what { color: var(--muted); }
+
+.spotlight h2 {
+  margin: 16px 0 14px;
+  max-width: 20em;
+  font-size: clamp(1.5rem, 1.05rem + 1.7vw, 2.25rem);
+  font-weight: 800;
+  font-stretch: 106%;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.spot-lede {
+  margin: 0;
+  max-width: 34em;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.spot-fig { margin: 0; }
+
+.wire {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.wire .shape {
+  fill: var(--floor);
+  fill: color-mix(in srgb, var(--c) 16%, var(--floor));
+  stroke: var(--c);
+  stroke-width: 1.8;
+}
+
+.wire .detail, .wire .air path {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wire .link {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-dasharray: 3 6;
+}
+
+.wire .air { --dy: 6px; }
+.wire-name { fill: var(--ink); font-size: 14px; font-weight: 700; }
+.wire-note { fill: var(--muted); font-size: 13.5px; font-stretch: 75%; font-weight: 500; letter-spacing: 0.02em; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .wire .link { animation: route 1.2s linear infinite; }
+  .wire .air path { animation: blow 2.4s ease-out infinite backwards; }
+  .wire .air path:nth-child(2) { animation-delay: 0.4s; }
+  .wire .air path:nth-child(3) { animation-delay: 0.8s; }
+}
+
+.spot-points {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px clamp(20px, 3vw, 40px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.spot-points li {
+  padding-top: 14px;
+  border-top: 1.5px solid var(--rule);
+  border-top-color: color-mix(in srgb, var(--c) 34%, var(--rule));
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+.spot-points strong {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  font-stretch: 112%;
+  letter-spacing: -0.01em;
+}
+
+.spot-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+}
+
+.spot-foot .actions { margin: 0; }
+
+.spot-note {
+  flex: 1 1 18em;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.spot-note a { color: var(--ink); font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 1.5px; white-space: nowrap; }
+
+@media (min-width: 760px) {
+  .spot-points { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+  .spotlight {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(32px, 5vw, 72px);
+    row-gap: 32px;
+  }
+  .spot-points, .spot-foot { grid-column: 1 / -1; }
 }
 
 /* Floor plan */
@@ -491,6 +650,7 @@ h1 {
   .plan .devices > .dev:nth-child(7) { animation-delay: 0.97s; }
   .plan .devices > .dev:nth-child(8) { animation-delay: 1.09s; }
   .plan .devices > .dev:nth-child(9) { animation-delay: 1.21s; }
+  .plan .devices > .dev:nth-child(10) { animation-delay: 1.33s; }
   .plan .devices > .dev .shape { animation: power-on-fill 0.9s ease-out backwards; animation-delay: inherit; }
 }
 
@@ -506,7 +666,7 @@ h1 {
 
 /* A lit device, or one a filter picked, is running: air blows, the vacuum's route moves,
    the drum turns, the NAS lights blink, the Homebridges' windows light up one by one,
-   photos come up one by one, a mail notification arrives, the light pulses */
+   photos come up one by one, the bridge's signal goes out, a mail notification arrives, the light pulses */
 @media (prefers-reduced-motion: no-preference) {
   .plan .dev:is(.is-lit, .is-match) .air path { animation: blow 2.4s ease-out infinite backwards; }
   .plan .dev:is(.is-lit, .is-match) .air path:nth-child(2) { animation-delay: 0.4s; }
@@ -527,6 +687,7 @@ h1 {
 
 .plan .air-down { --dy: 6px; }
 .plan .air-left { --dx: -6px; }
+.plan .air-right { --dx: 6px; }
 
 @keyframes blow {
   0% { opacity: 0; transform: none; }
