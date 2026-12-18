@@ -50,12 +50,12 @@ This repository is also the source of [www.ctsite.cc](https://www.ctsite.cc/), s
 
 ### How the home page is organized
 
-The page opens with a directory of four categories, each a tile linking to its section: Mac, Windows & Linux (`#desktop`), iPhone & Apple Watch (`#iphone`), Smart home (`#smart-home`) and NAS & Chrome (`#tools`). Between the directory and the sections, a spotlight (`section.spotlight`) sets one product apart, tinted with that product’s `c-<name>` color: currently KazeBridge32, whose card (`#kazebridge32`) sits in the smart-home section above the plugins. The Homebridge plugins, KazeBridge32 and the tools sit beside the floor plan, where each is a device in the home; the feature filters apply to the plugins only.
+The page opens with a directory of five categories by where the software runs, each a tile linking to its section: Mac, Windows & Linux (`#desktop`), iPhone & Apple Watch (`#iphone`), Homebridge (`#smart-home`, the plugins only), ESP32 (`#esp32`, KazeBridge32) and NAS & Chrome (`#tools`). Between the directory and the sections, a spotlight (`section.spotlight`) sets one product apart, tinted with that product’s `c-<name>` color: currently KazeBridge32. The Homebridge plugins, KazeBridge32 and the tools sit beside the floor plan, where each is a device in the home; the feature filters apply to the plugins only.
 
 The app cards carry their state as data, so a launch or a price change needs no edit:
 
 - `data-status` is `soon` or `live`. A `soon` card with `data-store` (`mac` or `ios`), `data-bundle-id` and `data-store-label` is looked up in Apple's lookup service (US store); once the store has the app, `site.js` adds the store link and price and switches the card to `live`.
-- `data-released` (YYYY-MM-DD) and `data-new-line`: a `live` app released within `data-new-days` (on `<main>`, 60) days gets a "New" badge, and the newest one is named, linked to `data-site`, above the heading.
+- `data-released` (YYYY-MM-DD) and `data-new-line`: a `live` app released within `data-new-days` (on `<main>`, 60) days gets a "New" badge, and the newest one is named, linked to `data-site`, above the heading. A card marked `live` in the markup without `data-released` shows no "New": to end an app's "New" early, take `data-released`, `data-new-line` and `data-site` off its card.
 - `data-pricing` points at a price file on the product's site (Turnout's `pricing.json`). Its price replaces the text in `[data-price]`, and a sale that hasn't ended shows in `.sale`.
 - The directory's status lines for `#desktop` and `#iphone` are counted from those cards. The text in the markup is what visitors without JavaScript see, so update it, and the cards' static state, when convenient after a launch.
 

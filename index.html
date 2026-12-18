@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://www.ctsite.cc/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, an ESP32 bridge, and tools for QNAP NAS and Chrome">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
@@ -93,10 +93,18 @@
         </li>
         <li>
           <a href="#smart-home">
-            <span class="dir-icons" aria-hidden="true"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""><img src="icons/roborock.svg" width="28" height="28" alt=""><img src="icons/daikin.svg" width="28" height="28" alt=""><img src="icons/hitachi.svg" width="28" height="28" alt=""><img src="icons/panasonic.svg" width="28" height="28" alt=""><img src="icons/mqtt.svg" width="28" height="28" alt=""></span>
-            <span class="dir-label">Smart home</span>
-            <span class="dir-line">Daikin, Hitachi, Panasonic, Roborock and MQTT devices in Apple Home, through Homebridge or an ESP32 bridge.</span>
-            <span class="dir-meta">5 plugins, 1 bridge · free, open source</span>
+            <span class="dir-icons" aria-hidden="true"><img src="icons/roborock.svg" width="28" height="28" alt=""><img src="icons/daikin.svg" width="28" height="28" alt=""><img src="icons/hitachi.svg" width="28" height="28" alt=""><img src="icons/panasonic.svg" width="28" height="28" alt=""><img src="icons/mqtt.svg" width="28" height="28" alt=""></span>
+            <span class="dir-label">Homebridge</span>
+            <span class="dir-line">Plugins that bring Daikin, Hitachi, Panasonic, Roborock and MQTT devices into Apple Home.</span>
+            <span class="dir-meta">5 plugins · free, open source</span>
+          </a>
+        </li>
+        <li>
+          <a href="#esp32">
+            <span class="dir-icons" aria-hidden="true"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""></span>
+            <span class="dir-label">ESP32</span>
+            <span class="dir-line">Firmware that adds HomeKit or Matter to the air conditioners you already own, with nothing to modify.</span>
+            <span class="dir-meta">1 bridge · free, open source</span>
           </a>
         </li>
         <li>
@@ -161,8 +169,7 @@
       <h2 id="desktop-title">Apps for Mac, Windows and Linux</h2>
       <p class="group-note">Native apps for macOS 15 or later, on Apple silicon and Intel. Turnout and InputWeave run on Windows as well, and InputWeave on Linux.</p>
       <ul class="projects">
-        <li class="project c-turnout" id="turnout" data-status="live" data-released="2026-10-26"
-            data-site="https://turnout.ctsite.cc/" data-new-line="Turnout, a WireGuard VPN client for Mac and Windows"
+        <li class="project c-turnout" id="turnout" data-status="live"
             data-pricing="https://turnout.ctsite.cc/assets/pricing.json">
           <img src="icons/turnout.png" width="56" height="56" alt="">
           <div>
@@ -186,8 +193,7 @@
             </p>
           </div>
         </li>
-        <li class="project c-inputweave" id="inputweave" data-status="live" data-released="2026-11-05"
-            data-site="https://inputweave.ctsite.cc/" data-new-line="InputWeave, one keyboard and mouse for your Mac, Windows and Linux computers">
+        <li class="project c-inputweave" id="inputweave" data-status="live">
           <img src="icons/inputweave.png" width="56" height="56" alt="">
           <div>
             <div class="project-head">
@@ -238,8 +244,7 @@
       <h2 id="iphone-title">iPhone and Apple Watch</h2>
       <p class="group-note">An iPhone app with its own Apple Watch app, widgets and Apple Health.</p>
       <ul class="projects">
-        <li class="project c-wata" id="wata" data-status="live" data-released="2026-11-04"
-            data-site="https://wata.ctsite.cc/" data-new-line="Wata, water reminders for iPhone and Apple Watch">
+        <li class="project c-wata" id="wata" data-status="live">
           <img class="icon-square" src="icons/wata.png" width="56" height="56" alt="">
           <div>
             <div class="project-head">
@@ -268,8 +273,8 @@
   <div class="rooms">
 
     <section class="group smart-home" aria-labelledby="smart-home">
-      <h2 id="smart-home">Homebridge plugins and an ESP32 bridge for Apple Home</h2>
-      <p class="group-note">Bring Daikin, Hitachi and Panasonic appliances, Roborock robot vacuums and MQTT devices into the Home app, with Siri, scenes and automations. The five plugins run on Homebridge, which you can host on a Raspberry Pi, a NAS or any always-on computer at home; KazeBridge32 needs no server, only an ESP32 board. All six are free and open source. On a QNAP NAS, <a href="#qnap-homebridge-manager">QNAP Homebridge Manager</a> runs several Homebridges side by side.</p>
+      <h2 id="smart-home">Homebridge plugins for Apple Home</h2>
+      <p class="group-note">Bring Daikin, Hitachi and Panasonic appliances, Roborock robot vacuums and MQTT devices into the Home app, with Siri, scenes and automations. Each plugin runs on Homebridge, which you can host on a Raspberry Pi, a NAS or any always-on computer at home. All five are free and open source. On a QNAP NAS, <a href="#qnap-homebridge-manager">QNAP Homebridge Manager</a> runs several Homebridges side by side.</p>
 
       <div class="plan-wrap">
         <figure class="plan-fig">
@@ -437,37 +442,6 @@
         </figure>
       </div>
 
-      <div class="bridge">
-        <ul class="projects">
-          <li class="project c-kaze" id="kazebridge32" data-status="live" data-released="2026-12-17"
-              data-site="https://kazebridge32.ctsite.cc/" data-new-line="KazeBridge32, HomeKit or Matter for the air conditioner you already own">
-            <img src="icons/kazebridge32.svg" width="56" height="56" alt="">
-            <div>
-              <div class="project-head">
-                <h3>KazeBridge32</h3>
-                <span class="status" hidden></span>
-              </div>
-              <p class="desc">Add HomeKit or Matter to the Wi-Fi air conditioners you already own, without modifying them. Install the firmware on one low-cost ESP32 board from your browser, leave the board on your home network, and it bridges several compatible units at once. You don’t open the air conditioner or change its firmware, its own app and remote keep working, and there is no Homebridge server to run.</p>
-              <dl class="facts">
-                <div><dt>Runs on</dt><dd>ESP32, ESP32-S3 or ESP32-C6 board</dd></div>
-                <div><dt>Works with</dt><dd>HomeKit or Matter; Daikin, Panasonic and Hitachi (Taiwan)</dd></div>
-                <div><dt>Connection</dt><dd>Local network first, cloud only when needed</dd></div>
-                <div><dt>Stage</dt><dd>Early test release, not yet verified on real hardware</dd></div>
-                <div><dt>Price</dt><dd>Free, open source (GPL-3.0)</dd></div>
-              </dl>
-              <p class="links">
-                <a href="https://kazebridge32.ctsite.cc/install/">Install KazeBridge32</a>
-                <a class="quiet" href="https://kazebridge32.ctsite.cc/">Product page</a>
-                <a class="quiet" href="https://kazebridge32.ctsite.cc/#devices">Compatible devices</a>
-                <a class="quiet" href="https://kazebridge32.ctsite.cc/#demo">Try the demo</a>
-                <a class="quiet" href="https://github.com/ctsite/KazeBridge32">Source code</a>
-                <a class="quiet" href="https://blog.ctsite.cc/2026/12/kazebridge32.html" hreflang="zh-Hant">Article (Chinese)</a>
-              </p>
-            </div>
-          </li>
-        </ul>
-      </div>
-
       <div class="plugins">
         <div class="filters" role="group" aria-label="Filter plugins by feature" hidden>
           <button type="button" class="chip" data-filter="all" aria-pressed="true"
@@ -585,6 +559,39 @@
           </li>
         </ul>
       </div>
+    </section>
+
+    <section class="group" id="esp32" aria-labelledby="esp32-title">
+      <h2 id="esp32-title">Firmware for ESP32 boards</h2>
+      <p class="group-note">Firmware for a low-cost ESP32 board, installed from your browser. The board itself is the bridge to HomeKit or Matter, so there is no Homebridge server to run.</p>
+      <ul class="projects">
+        <li class="project c-kaze" id="kazebridge32" data-status="live" data-released="2026-12-17"
+            data-site="https://kazebridge32.ctsite.cc/" data-new-line="KazeBridge32, HomeKit or Matter for the air conditioner you already own">
+          <img src="icons/kazebridge32.svg" width="56" height="56" alt="">
+          <div>
+            <div class="project-head">
+              <h3>KazeBridge32</h3>
+              <span class="status" hidden></span>
+            </div>
+            <p class="desc">Add HomeKit or Matter to the Wi-Fi air conditioners you already own, without modifying them. Install the firmware on one low-cost ESP32 board from your browser, leave the board on your home network, and it bridges several compatible units at once. You don’t open the air conditioner or change its firmware, its own app and remote keep working, and there is no Homebridge server to run.</p>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>ESP32, ESP32-S3 or ESP32-C6 board</dd></div>
+              <div><dt>Works with</dt><dd>HomeKit or Matter; Daikin, Panasonic and Hitachi (Taiwan)</dd></div>
+              <div><dt>Connection</dt><dd>Local network first, cloud only when needed</dd></div>
+              <div><dt>Stage</dt><dd>Early test release, not yet verified on real hardware</dd></div>
+              <div><dt>Price</dt><dd>Free, open source (GPL-3.0)</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://kazebridge32.ctsite.cc/install/">Install KazeBridge32</a>
+              <a class="quiet" href="https://kazebridge32.ctsite.cc/">Product page</a>
+              <a class="quiet" href="https://kazebridge32.ctsite.cc/#devices">Compatible devices</a>
+              <a class="quiet" href="https://kazebridge32.ctsite.cc/#demo">Try the demo</a>
+              <a class="quiet" href="https://github.com/ctsite/KazeBridge32">Source code</a>
+              <a class="quiet" href="https://blog.ctsite.cc/2026/12/kazebridge32.html" hreflang="zh-Hant">Article (Chinese)</a>
+            </p>
+          </div>
+        </li>
+      </ul>
     </section>
 
     <section class="group" id="tools" aria-labelledby="tools-title">

@@ -8,7 +8,7 @@
   var list = document.querySelector('.plugins');
   var filters = document.querySelector('.filters');
   var note = document.querySelector('.filter-note');
-  var tools = document.getElementById('tools');
+  var below = document.querySelectorAll('.rooms > .group[id]');
   var idle = document.querySelector('.cap-idle');
   var lit = document.querySelector('.cap-lit');
   var capName = document.querySelector('.cap-name');
@@ -117,7 +117,7 @@
   }
 
   // Filters: each plugin lists its features in data-tags; a chip keeps the plugins that have its tag.
-  // The tools stay listed, and their devices fade back on the plan while a feature is picked.
+  // The bridge and the tools stay listed, and their devices fade back on the plan while a feature is picked.
   function has(id, tag) {
     return tag === 'all' || (plugins[id].dataset.tags || '').split(/\s+/).indexOf(tag) !== -1;
   }
@@ -147,10 +147,10 @@
     paintFloors();
   }
 
-  // Named plugins and the tools below them slide to their new places instead of the whole page cross-fading.
+  // Named plugins and the sections below them slide to their new places instead of the whole page cross-fading.
   function name(on) {
     Object.keys(plugins).forEach(function (id) { plugins[id].style.viewTransitionName = on ? 'p-' + id : ''; });
-    if (tools) tools.style.viewTransitionName = on ? 'tools' : '';
+    below.forEach(function (section) { section.style.viewTransitionName = on ? 's-' + section.id : ''; });
     filters.style.viewTransitionName = on ? 'filters' : '';
   }
 

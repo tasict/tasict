@@ -1,6 +1,6 @@
 /* ctsite.cc home page
-   Idea: a directory of the products, sorted by where they run (Mac, Windows and Linux; iPhone and Apple Watch; smart home; NAS and Chrome).
-   The smart-home and tools products sit beside the floor plan of a Taiwanese apartment: each is a device in the home, and the room of the product being read lights up in that product's brand color.
+   Idea: a directory of the products, sorted by where they run (Mac, Windows and Linux; iPhone and Apple Watch; Homebridge; ESP32; NAS and Chrome).
+   The Homebridge plugins, the ESP32 bridge and the tools sit beside the floor plan of a Taiwanese apartment: each is a device in the home, and the room of the product being read lights up in that product's brand color.
    The site has no accent color of its own; color comes only from the products. Type is Archivo (width axis: condensed for plan labels, wide for names). */
 
 @font-face {
@@ -168,8 +168,8 @@ a:focus-visible {
 
 .nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
 
-/* Layout: the hero with the category directory, then the apps, then the smart-home and tools products with the floor plan.
-   One column on phones; on wide screens the Mac and iPhone sections sit side by side, and the plan stays put to the right of the plugins and tools. */
+/* Layout: the hero with the category directory, then the apps, then the Homebridge plugins, the ESP32 bridge and the tools with the floor plan.
+   One column on phones; on wide screens the Mac and iPhone sections sit side by side, and the plan stays put to the right of the plugins, the bridge and the tools. */
 
 .home { padding-bottom: 72px; }
 
@@ -192,7 +192,7 @@ a:focus-visible {
     column-gap: clamp(48px, 6vw, 96px);
   }
 
-  /* The smart-home section's heading, note and plugins fill the left column, so the plan can span the tools as well.
+  /* The Homebridge section's heading, note and plugins fill the left column, so the plan can span the ESP32 section and the tools as well.
      The section has no box of its own then, so its anchor (#smart-home) is on its heading. */
   .rooms {
     grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
@@ -200,8 +200,8 @@ a:focus-visible {
     row-gap: 0;
   }
   .rooms > .smart-home { display: contents; }
-  .rooms > .smart-home > *, .rooms > #tools { grid-column: 1; }
-  .rooms > #tools { margin-top: 52px; }
+  .rooms > .smart-home > *, .rooms > .group:not(.smart-home) { grid-column: 1; }
+  .rooms > .group:not(.smart-home) { margin-top: 52px; }
   .rooms > .smart-home > .plan-wrap {
     grid-column: 2;
     grid-row: 1 / span 5;
@@ -304,7 +304,7 @@ h1 {
 
 .directory ul {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
   list-style: none;
   margin: 36px 0 0;
@@ -367,8 +367,17 @@ h1 {
   font-variant-numeric: tabular-nums;
 }
 
+/* Five tiles: one row on wide screens, three over two below that, then two to a row with the odd one out full width */
+@media (max-width: 1179px) {
+  .directory ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .directory li { grid-column: span 2; }
+  .directory li:nth-child(n+4) { grid-column: span 3; }
+}
+
 @media (max-width: 999px) {
   .directory ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .directory li, .directory li:nth-child(n+4) { grid-column: auto; }
+  .directory li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 /* On phones each tile is one row: icons, then the label over the meta line */
