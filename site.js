@@ -189,6 +189,7 @@
   // service, and once the store has it the card links to it. An app with data-pricing reads its price,
   // and any sale, from its own site. From that, the cards' badges, the "New" line above the heading
   // and the directory's status lines are worked out, so a launch or a sale needs no edit here.
+  // The App Store lookup needs https://itunes.apple.com in the page's connect-src, which is left out while no card waits for the store.
   var home = document.querySelector('[data-new-days]');
   var apps = Array.prototype.slice.call(document.querySelectorAll('.project[data-status]'));
   var stores = {

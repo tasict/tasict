@@ -59,7 +59,7 @@ The app cards carry their state as data, so a launch or a price change needs no 
 - `data-pricing` points at a price file on the product's site (Turnout's `pricing.json`). Its price replaces the text in `[data-price]`, and a sale that hasn't ended shows in `.sale`.
 - The directory's status lines for `#desktop` and `#iphone` are counted from those cards. The text in the markup is what visitors without JavaScript see, so update it, and the cards' static state, when convenient after a launch.
 
-Any new origin that `site.js` reads from must be added to `connect-src` in the CSP of `index.html` and described in `privacy.html`.
+Any new origin that `site.js` reads from must be added to `connect-src` in the CSP of `index.html` and described in `privacy.html`. While no card waits for the App Store, `itunes.apple.com` is in neither: before marking a card `soon` with `data-store`, add it back to both.
 
 ### Adding a product
 
