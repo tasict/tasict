@@ -119,50 +119,6 @@
     </nav>
   </section>
 
-  <section class="spotlight c-kaze" aria-labelledby="spotlight-title">
-    <div class="spot-head">
-      <p class="spot-kicker"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""><span class="spot-name">KazeBridge32</span> <span class="spot-what">An ESP32 bridge for HomeKit or Matter</span></p>
-      <h2 id="spotlight-title">Add HomeKit or Matter to the air conditioner you already own. Nothing to modify.</h2>
-      <p class="spot-lede">KazeBridge32 is firmware for a low-cost ESP32 board. Leave the board on your home network, and air conditioners that never supported HomeKit or Matter show up in Apple Home, Google Home or Alexa.</p>
-    </div>
-
-    <figure class="spot-fig">
-      <svg class="wire" viewBox="0 0 360 150" role="img" aria-label="The home app talks to KazeBridge32, an ESP32 board on your Wi-Fi, over HomeKit or Matter. The board talks to the air conditioner, which is not modified.">
-        <path class="link" d="M82 58H146"/>
-        <path class="link" d="M214 58H260"/>
-        <rect class="shape" x="38" y="22" width="40" height="72" rx="8"/>
-        <path class="detail" d="M48 61L58 52L68 61M51 59V69H65V59"/>
-        <path class="detail" d="M162 24V30M174 24V30M186 24V30M198 24V30M162 86V92M174 86V92M186 86V92M198 86V92"/>
-        <rect class="shape" x="150" y="30" width="60" height="56" rx="5"/>
-        <rect class="detail" x="167" y="46" width="26" height="24" rx="2"/>
-        <path class="detail" d="M174 54H186M174 62H186"/>
-        <rect class="shape" x="264" y="42" width="72" height="22" rx="7"/>
-        <path class="detail" d="M272 55H328"/>
-        <g class="air"><path d="M280 74Q300 82 320 74"/><path d="M286 84Q300 90 314 84"/><path d="M292 94Q300 98 308 94"/></g>
-        <text class="wire-name" x="58" y="122" text-anchor="middle">Home app</text>
-        <text class="wire-note" x="58" y="140" text-anchor="middle">HomeKit or Matter</text>
-        <text class="wire-name" x="180" y="122" text-anchor="middle">KazeBridge32</text>
-        <text class="wire-note" x="180" y="140" text-anchor="middle">ESP32 on your Wi-Fi</text>
-        <text class="wire-name" x="300" y="122" text-anchor="middle">Air conditioner</text>
-        <text class="wire-note" x="300" y="140" text-anchor="middle">not modified</text>
-      </svg>
-    </figure>
-
-    <ul class="spot-points">
-      <li><strong>Nothing to modify.</strong> You flash only the ESP32. The air conditioner is never opened, its firmware stays as it is, and its own app and remote keep working.</li>
-      <li><strong>One board on your network.</strong> A single ESP32 on your Wi-Fi bridges several compatible units, with no Homebridge server to run. It reaches them over the local network wherever the brand allows.</li>
-      <li><strong>Air conditioners first.</strong> Compatible Daikin units, and Panasonic and Hitachi models sold in Taiwan. The device layer is brand-neutral, so more brands and appliances can follow.</li>
-    </ul>
-
-    <div class="spot-foot">
-      <p class="actions">
-        <a class="btn btn-solid" href="https://kazebridge32.ctsite.cc/">Visit the KazeBridge32 site</a>
-        <a class="btn" href="https://kazebridge32.ctsite.cc/#demo">Try the demo in your browser</a>
-      </p>
-      <p class="spot-note">Free and open source. An early test release, not yet verified on real hardware. <a href="#kazebridge32">What it runs on and works with</a></p>
-    </div>
-  </section>
-
   <div class="apps">
 
     <section class="group" id="desktop" aria-labelledby="desktop-title">
@@ -563,7 +519,7 @@
 
     <section class="group" id="esp32" aria-labelledby="esp32-title">
       <h2 id="esp32-title">Firmware for ESP32 boards</h2>
-      <p class="group-note">Firmware for a low-cost ESP32 board, installed from your browser. The board itself is the bridge to HomeKit or Matter, so there is no Homebridge server to run.</p>
+      <p class="group-note">A low-cost ESP32 board is itself the bridge to HomeKit or Matter, so there is no Homebridge server to run.</p>
       <ul class="projects">
         <li class="project c-kaze" id="kazebridge32" data-status="live" data-released="2026-12-17"
             data-site="https://kazebridge32.ctsite.cc/" data-new-line="KazeBridge32, HomeKit or Matter for the air conditioner you already own">
@@ -573,7 +529,28 @@
               <h3>KazeBridge32</h3>
               <span class="status" hidden></span>
             </div>
-            <p class="desc">Add HomeKit or Matter to the Wi-Fi air conditioners you already own, without modifying them. Install the firmware on one low-cost ESP32 board from your browser, leave the board on your home network, and it bridges several compatible units at once. You don’t open the air conditioner or change its firmware, its own app and remote keep working, and there is no Homebridge server to run.</p>
+            <p class="desc">Add HomeKit or Matter to the Wi-Fi air conditioners you already own, without modifying them, and they show up in Apple Home, Google Home or Alexa. Install the firmware on one low-cost ESP32 board from your browser and leave the board on your home network: it bridges several compatible units at once. The air conditioner is never opened, its firmware stays as it is, and its own app and remote keep working. It starts with air conditioners, and its device layer is brand-neutral, so more brands and appliances can follow.</p>
+            <figure class="wire-fig">
+              <svg class="wire" viewBox="0 0 360 150" role="img" aria-label="The home app talks to KazeBridge32, an ESP32 board on your Wi-Fi, over HomeKit or Matter. The board talks to the air conditioner, which is not modified.">
+                <path class="link" d="M82 58H146"/>
+                <path class="link" d="M214 58H260"/>
+                <rect class="shape" x="38" y="22" width="40" height="72" rx="8"/>
+                <path class="detail" d="M48 61L58 52L68 61M51 59V69H65V59"/>
+                <path class="detail" d="M162 24V30M174 24V30M186 24V30M198 24V30M162 86V92M174 86V92M186 86V92M198 86V92"/>
+                <rect class="shape" x="150" y="30" width="60" height="56" rx="5"/>
+                <rect class="detail" x="167" y="46" width="26" height="24" rx="2"/>
+                <path class="detail" d="M174 54H186M174 62H186"/>
+                <rect class="shape" x="264" y="42" width="72" height="22" rx="7"/>
+                <path class="detail" d="M272 55H328"/>
+                <g class="air"><path d="M280 74Q300 82 320 74"/><path d="M286 84Q300 90 314 84"/><path d="M292 94Q300 98 308 94"/></g>
+                <text class="wire-name" x="58" y="122" text-anchor="middle">Home app</text>
+                <text class="wire-note" x="58" y="140" text-anchor="middle">HomeKit or Matter</text>
+                <text class="wire-name" x="180" y="122" text-anchor="middle">KazeBridge32</text>
+                <text class="wire-note" x="180" y="140" text-anchor="middle">ESP32 on your Wi-Fi</text>
+                <text class="wire-name" x="300" y="122" text-anchor="middle">Air conditioner</text>
+                <text class="wire-note" x="300" y="140" text-anchor="middle">not modified</text>
+              </svg>
+            </figure>
             <dl class="facts">
               <div><dt>Runs on</dt><dd>ESP32, ESP32-S3 or ESP32-C6 board</dd></div>
               <div><dt>Works with</dt><dd>HomeKit or Matter; Daikin, Panasonic and Hitachi (Taiwan)</dd></div>

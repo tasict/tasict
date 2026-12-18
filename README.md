@@ -50,7 +50,7 @@ This repository is also the source of [www.ctsite.cc](https://www.ctsite.cc/), s
 
 ### How the home page is organized
 
-The page opens with a directory of five categories by where the software runs, each a tile linking to its section: Mac, Windows & Linux (`#desktop`), iPhone & Apple Watch (`#iphone`), Homebridge (`#smart-home`, the plugins only), ESP32 (`#esp32`, KazeBridge32) and NAS & Chrome (`#tools`). Between the directory and the sections, a spotlight (`section.spotlight`) sets one product apart, tinted with that product’s `c-<name>` color: currently KazeBridge32. The Homebridge plugins, KazeBridge32 and the tools sit beside the floor plan, where each is a device in the home; the feature filters apply to the plugins only.
+The page opens with a directory of five categories by where the software runs, each a tile linking to its section: Mac, Windows & Linux (`#desktop`), iPhone & Apple Watch (`#iphone`), Homebridge (`#smart-home`, the plugins only), ESP32 (`#esp32`, KazeBridge32) and NAS & Chrome (`#tools`). The Homebridge plugins, KazeBridge32 and the tools sit beside the floor plan, where each is a device in the home; the feature filters apply to the plugins only.
 
 The app cards carry their state as data, so a launch or a price change needs no edit:
 
