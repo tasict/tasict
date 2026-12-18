@@ -6,17 +6,17 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://itunes.apple.com https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Peaberry: keep your Mac awake while AI agents work</title>
-<meta name="description" content="Peaberry is a Mac menu bar app, coming soon, that keeps your Mac awake while AI agents work and hands sleep back to your settings when the last one finishes.">
+<meta name="description" content="Peaberry is a Mac menu bar app, on the Mac App Store, that keeps your Mac awake while AI agents work and hands sleep back to your settings when the last one finishes.">
 <link rel="canonical" href="https://www.ctsite.cc/peaberry/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ctsite.cc">
 <meta property="og:url" content="https://www.ctsite.cc/peaberry/">
 <meta property="og:title" content="Peaberry: keep your Mac awake while AI agents work">
-<meta property="og:description" content="Peaberry is a Mac menu bar app, coming soon, that keeps your Mac awake while AI agents work and hands sleep back to your settings when the last one finishes.">
+<meta property="og:description" content="Peaberry is a Mac menu bar app, on the Mac App Store, that keeps your Mac awake while AI agents work and hands sleep back to your settings when the last one finishes.">
 <meta property="og:image" content="https://www.ctsite.cc/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, and tools for QNAP NAS and Chrome">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, an ESP32 bridge, and tools for QNAP NAS and Chrome">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
@@ -44,7 +44,7 @@
 
 <main class="doc" id="main">
   <h1>Peaberry: keep your Mac awake while AI agents work</h1>
-  <p class="lede"><strong>Peaberry is coming soon and is not available yet.</strong> It is a menu bar app for macOS that lets AI agents keep the Mac awake while they work. When the last one is done, sleep goes back to your macOS settings. This page describes what it will do; the product site is where the release will be announced.</p>
+  <p class="lede">Peaberry is a menu bar app for macOS, on the Mac App Store, that lets AI agents keep the Mac awake while they work. When the last one is done, sleep goes back to your macOS settings.</p>
 
   <h2>The problem</h2>
   <p>macOS sleeps when nobody touches the keyboard. An AI agent working through a long task does not touch it either, so the Mac reaches its idle timer and sleeps in the middle of the job, and the session goes with it. The usual fixes are both bad: turning sleep off entirely and forgetting about it, or sitting nearby to nudge the mouse. Peaberry takes the third option — the agent itself asks for exactly the time its work needs.</p>
@@ -58,11 +58,11 @@
 
   <h2>Without agents: scenes</h2>
   <p>One of four scenes runs at a time. Smart control, the default, changes nothing about sleep except for agents' requests. Working keeps the Mac awake while processes you name are running, or while the CPU is busy, and waits two minutes after the work stops so the gap between jobs does not count. Presenting keeps the display on for two hours with the desktop hidden. Leaving it running allows eight hours for downloads, exports and backups, with the display allowed to sleep. A Diagnostics tab answers the two questions people actually ask — why is my Mac still awake, and why did it fall asleep — one line per answer.</p>
-  <p>Peaberry has no network access at all; the macOS sandbox would block it if it tried. It collects no data, has no analytics, no account and no tracking, and there is no subscription, in-app purchase or advertising. It will run on macOS 15 or later, on Apple silicon and Intel, and is planned for the Mac App Store. One limit no app can remove: a MacBook with its lid closed and no external display will still sleep.</p>
+  <p>Peaberry has no network access at all; the macOS sandbox would block it if it tried. It collects no data, has no analytics, no account and no tracking, and there is no subscription, in-app purchase or advertising. It runs on macOS 15 or later, on Apple silicon and Intel, and comes from the Mac App Store. One limit no app can remove: a MacBook with its lid closed and no external display will still sleep.</p>
 
   <h2>FAQ</h2>
   <p><strong>Is Peaberry available now?</strong></p>
-  <p>No. It is coming soon and has not been released. This page and the product site describe the finished design; watch the product site for the Mac App Store release.</p>
+  <p>Yes. It is on the Mac App Store, for macOS 15 or later on Apple silicon and Intel.</p>
   <p><strong>Which agents does it work with?</strong></p>
   <p>Any agent that can read a file and run shell commands. Setup is a prompt you paste into the agent's chat; the agent reads the skill file inside Peaberry and installs it in its own way.</p>
   <p><strong>Can an agent keep my Mac awake without my permission?</strong></p>
@@ -70,7 +70,8 @@
 
   <h2>Where to get it</h2>
   <ul>
-    <li>Product site (release news will appear there): <a href="https://peaberry.ctsite.cc/">peaberry.ctsite.cc</a></li>
+    <li>Download on the Mac App Store: <a href="https://apps.apple.com/app/id6826190677">Peaberry on the Mac App Store</a></li>
+    <li>Product site: <a href="https://peaberry.ctsite.cc/">peaberry.ctsite.cc</a></li>
     <li>Longer article (Traditional Chinese): <a href="https://blog.ctsite.cc/2026/10/peaberry.html">Peaberry, on the ctsite.cc blog</a></li>
   </ul>
 </main>
