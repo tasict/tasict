@@ -117,7 +117,7 @@
   }
 
   // Filters: each plugin lists its features in data-tags; a chip keeps the plugins that have its tag.
-  // The bridge and the tools stay listed, and their devices fade back on the plan while a feature is picked.
+  // The bridges and the tools stay listed, and their devices fade back on the plan while a feature is picked.
   function has(id, tag) {
     return tag === 'all' || (plugins[id].dataset.tags || '').split(/\s+/).indexOf(tag) !== -1;
   }

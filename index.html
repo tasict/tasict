@@ -6,17 +6,17 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ctsite.cc: Mac, PC and iPhone apps, Homebridge plugins for Apple Home</title>
-<meta name="description" content="Turnout for Mac and Windows, InputWeave for Mac, Windows and Linux, Peaberry for Mac, Wata for iPhone and Apple Watch, free, open-source Homebridge plugins and the KazeBridge32 ESP32 bridge for Apple Home, plus tools for QNAP NAS and Chrome.">
+<meta name="description" content="Turnout for Mac and Windows, InputWeave for Mac, Windows and Linux, Peaberry for Mac, Wata for iPhone and Apple Watch, free, open-source Homebridge plugins and the KazeBridge32 and LampSmartBridge32 ESP32 bridges for Apple Home, plus tools for QNAP NAS and Chrome.">
 <link rel="canonical" href="https://www.ctsite.cc/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ctsite.cc">
 <meta property="og:url" content="https://www.ctsite.cc/">
 <meta property="og:title" content="ctsite.cc: Mac, PC and iPhone apps, Homebridge plugins for Apple Home">
-<meta property="og:description" content="Apps for Mac, Windows, Linux and iPhone, and free, open-source Homebridge plugins and an ESP32 bridge that bring Daikin, Hitachi, Panasonic, Roborock and MQTT devices into Apple Home.">
+<meta property="og:description" content="Apps for Mac, Windows, Linux and iPhone, and free, open-source Homebridge plugins and ESP32 bridges that bring Daikin, Hitachi, Panasonic, Roborock and MQTT devices and Bluetooth ceiling lights into Apple Home.">
 <meta property="og:image" content="https://www.ctsite.cc/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, an ESP32 bridge, and tools for QNAP NAS and Chrome">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, ESP32 bridges, and tools for QNAP NAS and Chrome">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
@@ -71,7 +71,7 @@
   <section class="intro hero" aria-labelledby="hello">
     <div class="new-slot"><p class="new" hidden><span class="new-tag">New</span> <a href=""></a></p></div>
     <h1 id="hello">Software for your computers, your iPhone and your home.</h1>
-    <p class="lede">Apps for Mac, Windows and Linux, an app for iPhone and Apple Watch, and Homebridge plugins and an ESP32 bridge that bring the appliances you already own into Apple Home, plus tools for QNAP NAS and Chrome.</p>
+    <p class="lede">Apps for Mac, Windows and Linux, an app for iPhone and Apple Watch, and Homebridge plugins and ESP32 bridges that bring the appliances you already own into Apple Home, plus tools for QNAP NAS and Chrome.</p>
 
     <nav class="directory" id="products" aria-label="Product categories">
       <ul>
@@ -101,10 +101,10 @@
         </li>
         <li>
           <a href="#esp32">
-            <span class="dir-icons" aria-hidden="true"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""></span>
+            <span class="dir-icons" aria-hidden="true"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""><img src="icons/lampsmartbridge32.svg" width="28" height="28" alt=""></span>
             <span class="dir-label">ESP32</span>
-            <span class="dir-line">Firmware that adds HomeKit or Matter to the air conditioners you already own, with nothing to modify.</span>
-            <span class="dir-meta">1 bridge · free, open source</span>
+            <span class="dir-line">Firmware that adds HomeKit or Matter to air conditioners and puts Bluetooth ceiling lights on your Wi-Fi, with nothing to modify.</span>
+            <span class="dir-meta">2 bridges · free, open source</span>
           </a>
         </li>
         <li>
@@ -389,6 +389,16 @@
                 <rect class="shape" x="29" y="370" width="12" height="20" rx="2"/>
                 <path class="detail" d="M32 374.5H38M32.5 379H37.5V385.5H32.5Z"/>
               </a>
+              <a class="dev c-lamp" href="#lampsmartbridge32" data-project="lampsmartbridge32" data-room="bedroom"
+                 aria-label="LampSmartBridge32: ESP32 board on the nightstand in the bedroom, sending the ceiling light the same Bluetooth commands as its app"
+                 data-where="ESP32 board on the nightstand in the bedroom, sending the ceiling light the same Bluetooth commands as its app">
+                <path class="hit" d="M22 30H58L134 106V134H92L22 64Z"/>
+                <g class="fx"><circle class="glow" cx="116" cy="116" r="28"/><g class="air air-down-right"><path d="M56 52.5Q54 62 44.5 64"/><path d="M63.5 55Q60 68 47 71.5"/><path d="M71.5 57Q66.5 74.5 49 79.5"/></g></g>
+                <rect class="shape" x="33" y="37" width="12" height="20" rx="2"/>
+                <path class="detail" d="M36 41.5H42M36.5 46H41.5V52.5H36.5Z"/>
+                <circle class="shape" cx="116" cy="116" r="12"/>
+                <circle class="detail" cx="116" cy="116" r="6"/>
+              </a>
             </g>
           </svg>
           <figcaption class="plan-caption">
@@ -519,7 +529,7 @@
 
     <section class="group" id="esp32" aria-labelledby="esp32-title">
       <h2 id="esp32-title">Firmware for ESP32 boards</h2>
-      <p class="group-note">A low-cost ESP32 board is itself the bridge to HomeKit or Matter, so there is no Homebridge server to run.</p>
+      <p class="group-note">A low-cost ESP32 board is itself the bridge, so there is no Homebridge server to run. One firmware is for Wi-Fi air conditioners, the other for Bluetooth ceiling lights; both are free and open source.</p>
       <ul class="projects">
         <li class="project c-kaze" id="kazebridge32" data-status="live" data-released="2026-12-17"
             data-site="https://kazebridge32.ctsite.cc/" data-new-line="KazeBridge32, HomeKit or Matter for the air conditioner you already own">
@@ -565,6 +575,52 @@
               <a class="quiet" href="https://kazebridge32.ctsite.cc/#demo">Try the demo</a>
               <a class="quiet" href="https://github.com/ctsite/KazeBridge32">Source code</a>
               <a class="quiet" href="https://blog.ctsite.cc/2026/12/kazebridge32.html" hreflang="zh-Hant">Article (Chinese)</a>
+            </p>
+          </div>
+        </li>
+        <li class="project c-lamp" id="lampsmartbridge32" data-status="live" data-released="2026-12-19"
+            data-site="https://ctsite.github.io/LampSmartBridge32/" data-new-line="LampSmartBridge32, your Bluetooth ceiling light on your home network">
+          <img src="icons/lampsmartbridge32.svg" width="56" height="56" alt="">
+          <div>
+            <div class="project-head">
+              <h3>LampSmartBridge32</h3>
+              <span class="status" hidden></span>
+            </div>
+            <p class="desc">Put a ceiling light that only listens to its phone app over Bluetooth, such as one controlled by <span lang="zh-Hant">智光PRO</span>, on your home network. One low-cost ESP32 board near the lamp sends it the same commands as the app, and takes them from its own web page, from MQTT with Home Assistant discovery, or from Apple Home if you turn HomeKit on: on and off, brightness, color temperature, night light and five scenes. The lamp is not modified, and its app and remote keep working.</p>
+            <figure class="wire-fig">
+              <svg class="wire" viewBox="0 0 360 150" role="img" aria-label="You send a command over your Wi-Fi from the bridge’s page, MQTT, Home Assistant or the Home app. LampSmartBridge32, an ESP32 board near the lamp, broadcasts it over Bluetooth as the lamp’s app would. The lamp is not modified.">
+                <path class="link" d="M82 58H146"/>
+                <path class="link" d="M214 58H262"/>
+                <rect class="shape" x="38" y="22" width="40" height="72" rx="8"/>
+                <path class="detail" d="M49 54H67M51 54A7 7 0 0 0 65 54M58 64.5V68"/>
+                <path class="detail" d="M162 24V30M174 24V30M186 24V30M198 24V30M162 86V92M174 86V92M186 86V92M198 86V92"/>
+                <rect class="shape" x="150" y="30" width="60" height="56" rx="5"/>
+                <rect class="detail" x="167" y="46" width="26" height="24" rx="2"/>
+                <path class="detail" d="M174 54H186M174 62H186"/>
+                <path class="shape" d="M274 42A26 26 0 0 0 326 42Z"/>
+                <path class="detail" d="M264 42H336"/>
+                <g class="air"><path d="M300 76V86"/><path d="M282 72L277 81"/><path d="M318 72L323 81"/></g>
+                <text class="wire-name" x="58" y="122" text-anchor="middle">You</text>
+                <text class="wire-note" x="58" y="140" text-anchor="middle">over your Wi-Fi</text>
+                <text class="wire-name" x="180" y="122" text-anchor="middle">LampSmartBridge32</text>
+                <text class="wire-note" x="180" y="140" text-anchor="middle">ESP32 near the lamp</text>
+                <text class="wire-name" x="300" y="122" text-anchor="middle">Ceiling light</text>
+                <text class="wire-note" x="300" y="140" text-anchor="middle">not modified</text>
+              </svg>
+            </figure>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>Classic ESP32 board with 4 MB of flash</dd></div>
+              <div><dt>Works with</dt><dd>MQTT, Home Assistant, HomeKit; LampSmart Pro, Zhi Guang, Zhi Jia and Zhi Mei lamps</dd></div>
+              <div><dt>Connection</dt><dd>Your Wi-Fi to the board, Bluetooth to the lamp</dd></div>
+              <div><dt>Stage</dt><dd>Tested on one lamp so far; Home Assistant, HomeKit and other encodings not yet tried</dd></div>
+              <div><dt>Price</dt><dd>Free, open source (GPL-3.0)</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://ctsite.github.io/LampSmartBridge32/#start">Set up LampSmartBridge32</a>
+              <a class="quiet" href="https://ctsite.github.io/LampSmartBridge32/">Product page</a>
+              <a class="quiet" href="https://ctsite.github.io/LampSmartBridge32/#lamps">Which lamps</a>
+              <a class="quiet" href="https://ctsite.github.io/LampSmartBridge32/#mqtt">MQTT commands</a>
+              <a class="quiet" href="https://github.com/ctsite/LampSmartBridge32">Source code</a>
             </p>
           </div>
         </li>

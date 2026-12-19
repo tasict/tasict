@@ -1,6 +1,6 @@
 # ctsite.cc
 
-Apps for Mac, Windows, Linux, iPhone and Apple Watch, and free, open-source Homebridge plugins and an ESP32 bridge that bring the devices you already own into Apple Home, plus tools for QNAP NAS and Gmail. All products: **[www.ctsite.cc](https://www.ctsite.cc/)**
+Apps for Mac, Windows, Linux, iPhone and Apple Watch, and free, open-source Homebridge plugins and ESP32 bridges that bring the devices you already own into Apple Home, plus tools for QNAP NAS and Gmail. All products: **[www.ctsite.cc](https://www.ctsite.cc/)**
 
 | Product | What it does |
 | --- | --- |
@@ -23,6 +23,7 @@ These projects live in GitHub organizations, so they don't show in this account'
 | Repository | What it does |
 | --- | --- |
 | [ctsite/KazeBridge32](https://github.com/ctsite/KazeBridge32) | [KazeBridge32](https://kazebridge32.ctsite.cc/): firmware for an ESP32 board that adds HomeKit or Matter to the Wi-Fi air conditioners you already own, without modifying them and without a Homebridge server; open source |
+| [ctsite/LampSmartBridge32](https://github.com/ctsite/LampSmartBridge32) | [LampSmartBridge32](https://ctsite.github.io/LampSmartBridge32/): firmware for an ESP32 board that puts a Bluetooth ceiling light, which only its phone app could control, on your home network with MQTT, Home Assistant and HomeKit, without modifying the lamp; open source |
 | [ctsite/icloud-vault](https://github.com/ctsite/icloud-vault) | [Vault for iCloud](https://icloud-vault.ctsite.cc/): backs up iCloud Photos and iCloud Drive from several Apple IDs to your own storage, and serves them as a private web album; open source |
 | [ctsite/icloud-vault-qnap](https://github.com/ctsite/icloud-vault-qnap) | The QNAP app that installs and manages Vault for iCloud on QTS through Container Station |
 | [homebridge/qnap-homebridge-manager](https://github.com/homebridge/qnap-homebridge-manager) | Several Homebridges on one QNAP NAS, each in its own Docker container with its own address on your network |
@@ -50,7 +51,7 @@ This repository is also the source of [www.ctsite.cc](https://www.ctsite.cc/), s
 
 ### How the home page is organized
 
-The page opens with a directory of five categories by where the software runs, each a tile linking to its section: Mac, Windows & Linux (`#desktop`), iPhone & Apple Watch (`#iphone`), Homebridge (`#smart-home`, the plugins only), ESP32 (`#esp32`, KazeBridge32) and NAS & Chrome (`#tools`). The Homebridge plugins, KazeBridge32 and the tools sit beside the floor plan, where each is a device in the home; the feature filters apply to the plugins only.
+The page opens with a directory of five categories by where the software runs, each a tile linking to its section: Mac, Windows & Linux (`#desktop`), iPhone & Apple Watch (`#iphone`), Homebridge (`#smart-home`, the plugins only), ESP32 (`#esp32`, KazeBridge32 and LampSmartBridge32) and NAS & Chrome (`#tools`). The Homebridge plugins, the ESP32 bridges and the tools sit beside the floor plan, where each is a device in the home; the feature filters apply to the plugins only.
 
 The app cards carry their state as data, so a launch or a price change needs no edit:
 

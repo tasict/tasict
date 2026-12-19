@@ -1,6 +1,6 @@
 /* ctsite.cc home page
    Idea: a directory of the products, sorted by where they run (Mac, Windows and Linux; iPhone and Apple Watch; Homebridge; ESP32; NAS and Chrome).
-   The Homebridge plugins, the ESP32 bridge and the tools sit beside the floor plan of a Taiwanese apartment: each is a device in the home, and the room of the product being read lights up in that product's brand color.
+   The Homebridge plugins, the ESP32 bridges and the tools sit beside the floor plan of a Taiwanese apartment: each is a device in the home, and the room of the product being read lights up in that product's brand color.
    The site has no accent color of its own; color comes only from the products. Type is Archivo (width axis: condensed for plan labels, wide for names). */
 
 @font-face {
@@ -31,6 +31,7 @@
   --hbm: #17a2a0;
   --vault: #1d6b65;
   --kaze: #0b7f93;
+  --lamp: #a6560a;
   --pigeon: #d2382c;
   --turnout: #1f5fbf;
   --peaberry: #9a5800;
@@ -59,6 +60,7 @@
     --hbm: #4cc9c6;
     --vault: #5bbdb2;
     --kaze: #3cc2d6;
+    --lamp: #ffb75e;
     --pigeon: #ff7a6e;
     --turnout: #6fa3f2;
     --peaberry: #ffb224;
@@ -76,6 +78,7 @@
 .c-hbm { --c: var(--hbm); }
 .c-vault { --c: var(--vault); }
 .c-kaze { --c: var(--kaze); }
+.c-lamp { --c: var(--lamp); }
 .c-pigeon { --c: var(--pigeon); }
 .c-turnout { --c: var(--turnout); }
 .c-peaberry { --c: var(--peaberry); }
@@ -168,8 +171,8 @@ a:focus-visible {
 
 .nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1.5px; }
 
-/* Layout: the hero with the category directory, then the apps, then the Homebridge plugins, the ESP32 bridge and the tools with the floor plan.
-   One column on phones; on wide screens the Mac and iPhone sections sit side by side, and the plan stays put to the right of the plugins, the bridge and the tools. */
+/* Layout: the hero with the category directory, then the apps, then the Homebridge plugins, the ESP32 bridges and the tools with the floor plan.
+   One column on phones; on wide screens the Mac and iPhone sections sit side by side, and the plan stays put to the right of the plugins, the bridges and the tools. */
 
 .home { padding-bottom: 72px; }
 
@@ -504,6 +507,7 @@ h1 {
   .plan .devices > .dev:nth-child(8) { animation-delay: 1.09s; }
   .plan .devices > .dev:nth-child(9) { animation-delay: 1.21s; }
   .plan .devices > .dev:nth-child(10) { animation-delay: 1.33s; }
+  .plan .devices > .dev:nth-child(11) { animation-delay: 1.45s; }
   .plan .devices > .dev .shape { animation: power-on-fill 0.9s ease-out backwards; animation-delay: inherit; }
 }
 
@@ -519,7 +523,7 @@ h1 {
 
 /* A lit device, or one a filter picked, is running: air blows, the vacuum's route moves,
    the drum turns, the NAS lights blink, the Homebridges' windows light up one by one,
-   photos come up one by one, the bridge's signal goes out, a mail notification arrives, the light pulses */
+   photos come up one by one, the bridges' signals go out, a mail notification arrives, the lights pulse */
 @media (prefers-reduced-motion: no-preference) {
   .plan .dev:is(.is-lit, .is-match) .air path { animation: blow 2.4s ease-out infinite backwards; }
   .plan .dev:is(.is-lit, .is-match) .air path:nth-child(2) { animation-delay: 0.4s; }
@@ -541,6 +545,7 @@ h1 {
 .plan .air-down { --dy: 6px; }
 .plan .air-left { --dx: -6px; }
 .plan .air-right { --dx: 6px; }
+.plan .air-down-right { --dx: 4px; --dy: 4px; }
 
 @keyframes blow {
   0% { opacity: 0; transform: none; }
@@ -851,8 +856,8 @@ img.icon-square { border-radius: 22.5%; box-shadow: 0 0 0 1px var(--rule); }
 .links a.quiet { color: var(--muted); font-weight: 500; }
 .links a:hover { color: var(--ink); text-decoration-thickness: 2.5px; }
 
-/* KazeBridge32's drawing, in the plan's shapes: the home app, the board and the air conditioner, joined by the two links the board keeps up.
-   It takes the card's color. */
+/* The ESP32 bridges' drawings, in the plan's shapes: the home app or you, the board, and the air conditioner or the ceiling light,
+   joined by the two links the board keeps up. Each takes its card's color. */
 
 .wire-fig { margin: 16px 0 6px; }
 
