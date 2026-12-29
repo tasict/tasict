@@ -6,17 +6,17 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.googletagservices.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://turnout.ctsite.cc https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ctsite.cc: Mac, PC and iPhone apps, Homebridge plugins for Apple Home</title>
-<meta name="description" content="Turnout for Mac and Windows, InputWeave for Mac, Windows and Linux, Peaberry for Mac, Wata for iPhone and Apple Watch, free, open-source Homebridge plugins and the KazeBridge32 and LampSmartBridge32 ESP32 bridges for Apple Home, plus tools for QNAP NAS and Chrome.">
+<meta name="description" content="Turnout for Mac and Windows, InputWeave for Mac, Windows and Linux, Peaberry for Mac, Wata for iPhone and Apple Watch, free, open-source Homebridge plugins and ESP32 bridges for Apple Home, NamiBridge32 and ZigRouter for Zigbee gateways, plus tools for QNAP NAS and Chrome.">
 <link rel="canonical" href="https://www.ctsite.cc/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ctsite.cc">
 <meta property="og:url" content="https://www.ctsite.cc/">
 <meta property="og:title" content="ctsite.cc: Mac, PC and iPhone apps, Homebridge plugins for Apple Home">
-<meta property="og:description" content="Apps for Mac, Windows, Linux and iPhone, and free, open-source Homebridge plugins and ESP32 bridges that bring Daikin, Hitachi, Panasonic, Roborock and MQTT devices and Bluetooth ceiling lights into Apple Home.">
+<meta property="og:description" content="Apps for Mac, Windows, Linux and iPhone; free, open-source Homebridge plugins and ESP32 bridges that bring Daikin, Hitachi, Panasonic, Roborock and MQTT devices and Bluetooth ceiling lights into Apple Home; and firmware for Zigbee gateways.">
 <meta property="og:image" content="https://www.ctsite.cc/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, ESP32 bridges, and tools for QNAP NAS and Chrome">
+<meta property="og:image:alt" content="The ctsite.cc home page: apps for Mac, Windows, Linux, iPhone and Apple Watch, Homebridge plugins, ESP32 and Zigbee firmware, and tools for QNAP NAS and Chrome">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
@@ -71,7 +71,7 @@
   <section class="intro hero" aria-labelledby="hello">
     <div class="new-slot"><p class="new" hidden><span class="new-tag">New</span> <a href=""></a></p></div>
     <h1 id="hello">Software for your computers, your iPhone and your home.</h1>
-    <p class="lede">Apps for Mac, Windows and Linux, an app for iPhone and Apple Watch, and Homebridge plugins and ESP32 bridges that bring the appliances you already own into Apple Home, plus tools for QNAP NAS and Chrome.</p>
+    <p class="lede">Apps for Mac, Windows, Linux, iPhone and Apple Watch; Homebridge plugins and ESP32 bridges that bring the appliances you own into Apple Home; firmware for Zigbee gateways; and tools for QNAP NAS and Chrome.</p>
 
     <nav class="directory" id="products" aria-label="Product categories">
       <ul>
@@ -101,10 +101,10 @@
         </li>
         <li>
           <a href="#esp32">
-            <span class="dir-icons" aria-hidden="true"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""><img src="icons/lampsmartbridge32.svg" width="28" height="28" alt=""></span>
-            <span class="dir-label">ESP32</span>
-            <span class="dir-line">Firmware that adds HomeKit or Matter to air conditioners and puts Bluetooth ceiling lights on your Wi-Fi, with nothing to modify.</span>
-            <span class="dir-meta">2 bridges · free, open source</span>
+            <span class="dir-icons" aria-hidden="true"><img src="icons/kazebridge32.svg" width="28" height="28" alt=""><img src="icons/lampsmartbridge32.svg" width="28" height="28" alt=""><img src="icons/namibridge32.svg" width="28" height="28" alt=""><img src="icons/zigrouter.svg" width="28" height="28" alt=""></span>
+            <span class="dir-label">ESP32 &amp; Zigbee</span>
+            <span class="dir-line">HomeKit or Matter for air conditioners, Wi-Fi for Bluetooth ceiling lights, and new firmware for Zigbee gateways.</span>
+            <span class="dir-meta">4 projects · open source</span>
           </a>
         </li>
         <li>
@@ -399,6 +399,24 @@
                 <circle class="shape" cx="116" cy="116" r="12"/>
                 <circle class="detail" cx="116" cy="116" r="6"/>
               </a>
+              <a class="dev c-nami" href="#namibridge32" data-project="namibridge32" data-room="kitchen"
+                 aria-label="NamiBridge32: Zigbee gateway on the kitchen counter, running the kitchen light and the other Zigbee devices"
+                 data-where="Zigbee gateway on the kitchen counter, running the kitchen light and the other Zigbee devices">
+                <path class="hit" d="M488 196H548L584 186H614V216H590L552 230H488Z"/>
+                <g class="fx"><circle class="glow" cx="520" cy="212" r="30"/><path class="trail" d="M588 202L546 210"/></g>
+                <rect class="shape" x="590" y="193" width="17" height="17" rx="4.5"/>
+                <path class="detail" d="M593.5 204.5Q596 201.5 598.5 204.5T603.5 204.5M595 199L598.5 196.5L602.5 198"/>
+                <rect class="shape" x="498" y="205" width="44" height="14" rx="7"/>
+                <path class="detail" d="M506 212H534"/>
+              </a>
+              <a class="dev c-zig" href="#zigrouter" data-project="zigrouter" data-room="dining"
+                 aria-label="ZigRouter: Sonoff ZBBridge in the dining area, passing Zigbee messages on between the coordinator and the devices far from it"
+                 data-where="Sonoff ZBBridge in the dining area, passing Zigbee messages on between the coordinator and the devices far from it">
+                <rect class="hit" x="398" y="284" width="30" height="40"/>
+                <g class="fx"><path class="trail" d="M588 207Q470 236 421 294M411 300L358 238M410 303L266 262M411 307L342 334"/><g><circle class="node" cx="355" cy="234" r="4.5"/><circle class="node" cx="261" cy="260.5" r="4.5"/><circle class="node" cx="337" cy="336" r="4.5"/></g></g>
+                <rect class="shape" x="412" y="297" width="14" height="14" rx="4"/>
+                <path class="detail" d="M419 307.5V304.5M415.8 302A4.6 4.6 0 0 1 422.2 302"/>
+              </a>
             </g>
           </svg>
           <figcaption class="plan-caption">
@@ -528,8 +546,8 @@
     </section>
 
     <section class="group" id="esp32" aria-labelledby="esp32-title">
-      <h2 id="esp32-title">Firmware for ESP32 boards</h2>
-      <p class="group-note">A low-cost ESP32 board is itself the bridge, so there is no Homebridge server to run. One firmware is for Wi-Fi air conditioners, the other for Bluetooth ceiling lights; both are free and open source.</p>
+      <h2 id="esp32-title">Firmware for ESP32 boards and Zigbee gateways</h2>
+      <p class="group-note">KazeBridge32 and LampSmartBridge32 make a low-cost ESP32 board the bridge for your Wi-Fi air conditioners or your Bluetooth ceiling light, with no Homebridge server to run. NamiBridge32 and ZigRouter replace the firmware of a Zigbee gateway: one runs your Zigbee devices by itself, the other extends the Zigbee network you have. All four are free and open source.</p>
       <ul class="projects">
         <li class="project c-kaze" id="kazebridge32" data-status="live" data-released="2026-12-17"
             data-site="https://kazebridge32.ctsite.cc/" data-new-line="KazeBridge32, HomeKit or Matter for the air conditioner you already own">
@@ -621,6 +639,110 @@
               <a class="quiet" href="https://ctsite.github.io/LampSmartBridge32/#lamps">Which lamps</a>
               <a class="quiet" href="https://ctsite.github.io/LampSmartBridge32/#mqtt">MQTT commands</a>
               <a class="quiet" href="https://github.com/ctsite/LampSmartBridge32">Source code</a>
+            </p>
+          </div>
+        </li>
+        <li class="project c-nami" id="namibridge32" data-status="live" data-released="2026-12-27"
+            data-site="https://namibridge32.ctsite.cc/" data-new-line="NamiBridge32, your whole Zigbee home on one small bridge">
+          <img src="icons/namibridge32.svg" width="56" height="56" alt="">
+          <div>
+            <div class="project-head">
+              <h3>NamiBridge32</h3>
+              <span class="status" hidden></span>
+            </div>
+            <p class="desc">Turn a Sonoff Zigbee Bridge Pro, or another ESP32 Zigbee gateway, into a bridge that runs by itself. Your switches, lamps and sensors, and the triggers between them, live on the bridge, with a web page of its own to run them, a 3D map of the network, and MQTT for whatever else listens: no server beside it, no account and no cloud. Over Tasmota it installs without opening the case, and a Bridge Pro takes over Tasmota’s whole Zigbee network, so nothing has to be paired again.</p>
+            <figure class="wire-fig">
+              <svg class="wire" viewBox="0 0 360 150" role="img" aria-label="You use the page that NamiBridge32 serves, or MQTT. NamiBridge32, the new firmware of your Zigbee gateway, runs the switches, lamps and sensors in the Zigbee network.">
+                <path class="link" d="M82 58H148"/>
+                <path class="link" d="M212 58H258"/>
+                <path class="link" d="M292 50L311 40"/>
+                <path class="link" d="M292 66L309 76"/>
+                <rect class="shape" x="38" y="22" width="40" height="72" rx="8"/>
+                <path class="detail" d="M46 40H57M46 58H57M46 76H57"/>
+                <circle class="detail" cx="67" cy="40" r="3"/>
+                <circle class="detail" cx="67" cy="58" r="3"/>
+                <circle class="detail" cx="67" cy="76" r="3"/>
+                <rect class="shape" x="152" y="30" width="56" height="56" rx="14"/>
+                <path class="detail" d="M163 70Q171.5 61 180 70T197 70M168 54L178 44L192 49"/>
+                <circle class="detail" cx="168" cy="54" r="2"/>
+                <circle class="detail" cx="178" cy="44" r="2"/>
+                <circle class="detail" cx="192" cy="49" r="2"/>
+                <rect class="shape" x="262" y="42" width="28" height="32" rx="5"/>
+                <path class="detail" d="M276 42V74M269 49V52M283 49V52"/>
+                <circle class="shape" cx="324" cy="34" r="12"/>
+                <path class="detail" d="M316 26L332 42M332 26L316 42"/>
+                <rect class="shape" x="313" y="71" width="22" height="22" rx="6"/>
+                <circle class="detail" cx="324" cy="82" r="4"/>
+                <text class="wire-name" x="58" y="122" text-anchor="middle">You</text>
+                <text class="wire-note" x="58" y="140" text-anchor="middle">its page or MQTT</text>
+                <text class="wire-name" x="180" y="122" text-anchor="middle">NamiBridge32</text>
+                <text class="wire-note" x="180" y="140" text-anchor="middle">on your Zigbee gateway</text>
+                <text class="wire-name" x="300" y="122" text-anchor="middle">Zigbee devices</text>
+                <text class="wire-note" x="300" y="140" text-anchor="middle">and their triggers</text>
+              </svg>
+            </figure>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>Sonoff Zigbee Bridge Pro (ZBBridge-P), ZB-GW03 V1.2, SMLIGHT SLZB-MR5U</dd></div>
+              <div><dt>Works with</dt><dd>Zigbee devices, Yeelight lamps, and Bluetooth sensors where the board has Bluetooth; MQTT with Home Assistant discovery, no HomeKit or Matter of its own</dd></div>
+              <div><dt>Stage</dt><dd>Running in homes on the Bridge Pro; the SLZB-MR5U, Zigbee devices on a ZB-GW03 and the web installer not yet tried on a board</dd></div>
+              <div><dt>Price</dt><dd>Free, open source (GPL-3.0)</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://namibridge32.ctsite.cc/install/">Install NamiBridge32</a>
+              <a class="quiet" href="https://namibridge32.ctsite.cc/">Product page</a>
+              <a class="quiet" href="https://namibridge32.ctsite.cc/#boards">Which boards</a>
+              <a class="quiet" href="https://namibridge32.ctsite.cc/#demo">Try the demo</a>
+              <a class="quiet" href="https://github.com/ctsite/NamiBridge32">Source code</a>
+            </p>
+          </div>
+        </li>
+        <li class="project c-zig" id="zigrouter" data-status="live" data-released="2026-12-27"
+            data-site="https://zigrouter.ctsite.cc/" data-new-line="ZigRouter, a Zigbee router made from a Sonoff ZBBridge">
+          <img src="icons/zigrouter.svg" width="56" height="56" alt="">
+          <div>
+            <div class="project-head">
+              <h3>ZigRouter</h3>
+              <span class="status" hidden></span>
+            </div>
+            <p class="desc">Keep Zigbee devices far from the coordinator connected. Plugged in halfway, a Sonoff ZBBridge with ZigRouter passes messages on for the devices around it, and a web page of its own shows how it is connected, with a 3D map of the network. It joins the Zigbee network you have like any other device, and your coordinator stays what it is. Over Tasmota it installs without opening the case. The ZBBridge Pro has a different chip; that one runs <a href="#namibridge32">NamiBridge32</a>.</p>
+            <figure class="wire-fig">
+              <svg class="wire" viewBox="0 0 360 150" role="img" aria-label="Your Zigbee coordinator stays as it is. ZigRouter, on a Sonoff ZBBridge plugged in halfway, passes messages on between it and the devices too far away to reach it.">
+                <path class="link" d="M84 58H148"/>
+                <path class="link" d="M212 50L268 37"/>
+                <path class="link" d="M212 58H306"/>
+                <path class="link" d="M212 66L268 80"/>
+                <circle class="shape" cx="58" cy="58" r="22"/>
+                <circle class="detail" cx="58" cy="58" r="4.5"/>
+                <path class="detail" d="M58 53.5V44M54.1 60.25L46 65M61.9 60.25L70 65"/>
+                <rect class="shape" x="152" y="30" width="56" height="56" rx="14"/>
+                <path class="detail" d="M164 65H196V76H164ZM171 70.5H171.01M178 70.5H178.01M180 65V56M174.5 50.5A7.8 7.8 0 0 1 185.5 50.5M169 45A15.6 15.6 0 0 1 191 45"/>
+                <circle class="shape" cx="282" cy="34" r="12"/>
+                <path class="detail" d="M274 26L290 42M290 26L274 42"/>
+                <rect class="shape" x="310" y="43" width="20" height="30" rx="4"/>
+                <path class="detail" d="M325 58H325.01"/>
+                <rect class="shape" x="271" y="72" width="22" height="22" rx="6"/>
+                <circle class="detail" cx="282" cy="83" r="4"/>
+                <text class="wire-name" x="58" y="122" text-anchor="middle">Coordinator</text>
+                <text class="wire-note" x="58" y="140" text-anchor="middle">stays as it is</text>
+                <text class="wire-name" x="180" y="122" text-anchor="middle">ZigRouter</text>
+                <text class="wire-note" x="180" y="140" text-anchor="middle">on a Sonoff ZBBridge</text>
+                <text class="wire-name" x="300" y="122" text-anchor="middle">Far devices</text>
+                <text class="wire-note" x="300" y="140" text-anchor="middle">stay connected</text>
+              </svg>
+            </figure>
+            <dl class="facts">
+              <div><dt>Runs on</dt><dd>Sonoff ZBBridge (ESP8266), unless it is your coordinator now</dd></div>
+              <div><dt>Works with</dt><dd>The Zigbee coordinator you have; reports in Zigbee2MQTT</dd></div>
+              <div><dt>Connection</dt><dd>Your home network, no cloud; it only asks GitHub for updates</dd></div>
+              <div><dt>Stage</dt><dd>Running on two real bridges, one of them in a network of some 50 devices</dd></div>
+              <div><dt>Price</dt><dd>Free, open source (GPL-3.0)</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://zigrouter.ctsite.cc/install/">Install ZigRouter</a>
+              <a class="quiet" href="https://zigrouter.ctsite.cc/">Product page</a>
+              <a class="quiet" href="https://zigrouter.ctsite.cc/#fit">Will it run on mine?</a>
+              <a class="quiet" href="https://zigrouter.ctsite.cc/#try">Try the demo</a>
+              <a class="quiet" href="https://github.com/ctsite/ZigRouter">Source code</a>
             </p>
           </div>
         </li>
