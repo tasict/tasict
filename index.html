@@ -435,17 +435,20 @@
           <button type="button" class="chip" data-filter="local" aria-pressed="false"
                   data-note="Talks to the device on your home network, so everyday control does not depend on the maker’s cloud.">Local control <span class="chip-n"></span></button>
           <button type="button" class="chip" data-filter="verified" aria-pressed="false"
-                  data-note="Reviewed by the Homebridge team and listed as a verified plugin.">Verified <span class="chip-n"></span></button>
+                  data-note="Reviewed by the Homebridge team: verified, or certified under the program that replaced it.">Verified <span class="chip-n"></span></button>
           <button type="button" class="chip" data-filter="taiwan" aria-pressed="false"
                   data-note="For appliances sold in Taiwan, controlled through the maker’s Taiwanese app.">Taiwan models <span class="chip-n"></span></button>
         </div>
         <p class="filter-note" aria-live="polite" hidden></p>
 
         <ul class="projects">
-          <li class="project c-roborock" id="roborock" data-tags="matter local">
+          <li class="project c-roborock" id="roborock" data-tags="matter local verified">
             <img src="icons/roborock.svg" width="56" height="56" alt="">
             <div>
-              <h3>Roborock Vacuum</h3>
+              <div class="project-head">
+                <h3>Roborock Vacuum</h3>
+                <span class="verified"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Certified by Homebridge</span>
+              </div>
               <p class="desc">Control Roborock robot vacuums from the Home app over HomeKit or Matter. Start a clean with Siri or an automation, and keep local control when the Roborock cloud is down.</p>
               <dl class="facts">
                 <div><dt>Works with</dt><dd>HomeKit, Matter</dd></div>
@@ -523,10 +526,13 @@
               </p>
             </div>
           </li>
-          <li class="project c-mqtt" id="mqtt" data-tags="local">
+          <li class="project c-mqtt" id="mqtt" data-tags="local verified">
             <img src="icons/mqtt.svg" width="56" height="56" alt="">
             <div>
-              <h3>MQTT Thing EX</h3>
+              <div class="project-head">
+                <h3>MQTT Thing EX</h3>
+                <span class="verified"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Certified by Homebridge</span>
+              </div>
               <p class="desc">Turn MQTT topics into HomeKit accessories, from lights and sensors to locks and thermostats. A maintained TypeScript successor to homebridge-mqttthing that reads your existing configuration unchanged.</p>
               <dl class="facts">
                 <div><dt>Works with</dt><dd>HomeKit</dd></div>
@@ -549,8 +555,7 @@
       <h2 id="esp32-title">Firmware for ESP32 boards and Zigbee gateways</h2>
       <p class="group-note">KazeBridge32 and LampSmartBridge32 make a low-cost ESP32 board the bridge for your Wi-Fi air conditioners or your Bluetooth ceiling light, with no Homebridge server to run. NamiBridge32 and ZigRouter replace the firmware of a Zigbee gateway: one runs your Zigbee devices by itself, the other extends the Zigbee network you have. All four are free and open source.</p>
       <ul class="projects">
-        <li class="project c-kaze" id="kazebridge32" data-status="live" data-released="2026-12-17"
-            data-site="https://kazebridge32.ctsite.cc/" data-new-line="KazeBridge32, HomeKit or Matter for the air conditioner you already own">
+        <li class="project c-kaze" id="kazebridge32" data-status="live">
           <img src="icons/kazebridge32.svg" width="56" height="56" alt="">
           <div>
             <div class="project-head">
@@ -596,8 +601,7 @@
             </p>
           </div>
         </li>
-        <li class="project c-lamp" id="lampsmartbridge32" data-status="live" data-released="2026-12-19"
-            data-site="https://ctsite.github.io/LampSmartBridge32/" data-new-line="LampSmartBridge32, your Bluetooth ceiling light on your home network">
+        <li class="project c-lamp" id="lampsmartbridge32" data-status="live">
           <img src="icons/lampsmartbridge32.svg" width="56" height="56" alt="">
           <div>
             <div class="project-head">
@@ -642,8 +646,7 @@
             </p>
           </div>
         </li>
-        <li class="project c-nami" id="namibridge32" data-status="live" data-released="2026-12-27"
-            data-site="https://namibridge32.ctsite.cc/" data-new-line="NamiBridge32, your whole Zigbee home on one small bridge">
+        <li class="project c-nami" id="namibridge32" data-status="live">
           <img src="icons/namibridge32.svg" width="56" height="56" alt="">
           <div>
             <div class="project-head">
@@ -696,8 +699,7 @@
             </p>
           </div>
         </li>
-        <li class="project c-zig" id="zigrouter" data-status="live" data-released="2026-12-27"
-            data-site="https://zigrouter.ctsite.cc/" data-new-line="ZigRouter, a Zigbee router made from a Sonoff ZBBridge">
+        <li class="project c-zig" id="zigrouter" data-status="live">
           <img src="icons/zigrouter.svg" width="56" height="56" alt="">
           <div>
             <div class="project-head">
